@@ -1,0 +1,3737 @@
+### dict:muse [dictionary]
+Q: Which address does the concept 'muse' resolve to, and what are its terms in 8 languages?
+A: address: bulk-muse
+terms: ja=ミューズ, en=muse, zh=缪斯, ko=뮤즈, es=musa, fr=muse, de=muse, ru=муза
+
+### dict:agent [dictionary]
+Q: Which address does the concept 'agent' resolve to, and what are its terms in 8 languages?
+A: address: bulk-agent
+terms: ja=エージェント, en=agent, zh=代理, ko=에이전트, es=agente, fr=agent, de=agent, ru=агент
+
+### dict:binary [dictionary]
+Q: Which address does the concept 'binary' resolve to, and what are its terms in 8 languages?
+A: address: bulk-binary
+terms: ja=バイナリ, en=binary, zh=二进制, ko=이진수, es=binario, fr=binaire, de=binär, ru=двоичный
+
+### dict:space [dictionary]
+Q: Which address does the concept 'space' resolve to, and what are its terms in 8 languages?
+A: address: bulk-space
+terms: ja=スペース, en=space, zh=空间, ko=공간, es=espacio, fr=espace, de=raum, ru=пространство
+
+### dict:compiler [dictionary]
+Q: Which address does the concept 'compiler' resolve to, and what are its terms in 8 languages?
+A: address: bulk-compiler
+terms: ja=コンパイラ, en=compiler, zh=编译器, ko=컴파일러, es=compilador, fr=compilateur, de=compiler, ru=компилятор
+
+### dict:soul [dictionary]
+Q: Which address does the concept 'soul' resolve to, and what are its terms in 8 languages?
+A: address: bulk-soul
+terms: ja=ソウル, en=soul, zh=灵魂, ko=영혼, es=alma, fr=âme, de=seele, ru=душа
+
+### dict:general-purpose [dictionary]
+Q: Which address does the concept 'general-purpose' resolve to, and what are its terms in 8 languages?
+A: address: bulk-general-purpose
+terms: ja=汎用, en=general, zh=通用, ko=범용, es=general, fr=général, de=allgemein, ru=универсальный
+
+### dict:implicitization [dictionary]
+Q: Which address does the concept 'implicitization' resolve to, and what are its terms in 8 languages?
+A: address: bulk-implicitization
+terms: ja=暗黙化, en=implicitization, zh=隐式化, ko=암시화, es=implicitación, fr=implicitisation, de=implizierung, ru=имплицитизация
+
+### dict:public-key [dictionary]
+Q: Which address does the concept 'public-key' resolve to, and what are its terms in 8 languages?
+A: address: bulk-public-key
+terms: ja=公開鍵, en=public key, zh=公钥, ko=공개키, es=clave pública, fr=clé publique, de=öffentlicher schlüssel, ru=публичный ключ
+
+### dict:kaggle [dictionary]
+Q: Which address does the concept 'kaggle' resolve to, and what are its terms in 8 languages?
+A: address: bulk-kaggle
+terms: ja=kaggle, en=kaggle, zh=kaggle, ko=kaggle, es=kaggle, fr=kaggle, de=kaggle, ru=kaggle
+
+### dict:token [dictionary]
+Q: Which address does the concept 'token' resolve to, and what are its terms in 8 languages?
+A: address: bulk-token
+terms: ja=トークン, en=token, zh=令牌, ko=토큰, es=ficha, fr=jeton, de=token, ru=токен
+
+### dict:hypothesis-device [dictionary]
+Q: Which address does the concept 'hypothesis-device' resolve to, and what are its terms in 8 languages?
+A: address: bulk-hypothesis-device
+terms: ja=願望装置, en=hypothesis device, zh=愿望装置, ko=소원 장치, es=dispositivo de deseos, fr=dispositif de souhait, de=wunschgerät, ru=устройство желаний
+
+### dict:llama [dictionary]
+Q: Which address does the concept 'llama' resolve to, and what are its terms in 8 languages?
+A: address: bulk-llama
+terms: ja=ラマ, en=llama, zh=美洲驼, ko=라마, es=llama, fr=lama, de=lama, ru=лама
+
+### dict:python [dictionary]
+Q: Which address does the concept 'python' resolve to, and what are its terms in 8 languages?
+A: address: bulk-python
+terms: ja=パイソン, en=python, zh=蟒蛇, ko=파이썬, es=pitón, fr=python, de=python, ru=питон
+
+### dict:carry [dictionary]
+Q: Which address does the concept 'carry' resolve to, and what are its terms in 8 languages?
+A: address: bulk-carry
+terms: ja=キャリー, en=carry, zh=携带, ko=캐리, es=llevar, fr=porter, de=tragen, ru=перенос
+
+### dict:context [dictionary]
+Q: Which address does the concept 'context' resolve to, and what are its terms in 8 languages?
+A: address: bulk-context
+terms: ja=コンテキスト, en=context, zh=上下文, ko=컨텍스트, es=contexto, fr=contexte, de=kontext, ru=контекст
+
+### dict:process [dictionary]
+Q: Which address does the concept 'process' resolve to, and what are its terms in 8 languages?
+A: address: bulk-process
+terms: ja=プロセス, en=process, zh=过程, ko=프로세스, es=proceso, fr=processus, de=prozess, ru=процесс
+
+### dict:meta [dictionary]
+Q: Which address does the concept 'meta' resolve to, and what are its terms in 8 languages?
+A: address: bulk-meta
+terms: ja=メタ, en=meta, zh=元, ko=메타, es=meta, fr=méta, de=meta, ru=мета
+
+### dict:model [dictionary]
+Q: Which address does the concept 'model' resolve to, and what are its terms in 8 languages?
+A: address: bulk-model
+terms: ja=モデル, en=model, zh=模型, ko=모델, es=modelo, fr=modèle, de=modell, ru=модель
+
+### dict:gradient [dictionary]
+Q: Which address does the concept 'gradient' resolve to, and what are its terms in 8 languages?
+A: address: bulk-gradient
+terms: ja=勾配, en=gradient, zh=梯度, ko=그래디언트, es=gradiente, fr=gradient, de=gradient, ru=градиент
+
+### dict:provisional-node [dictionary]
+Q: Which address does the concept 'provisional-node' resolve to, and what are its terms in 8 languages?
+A: address: provisional-entry-work
+terms: ja=仮極, en=provisional node, zh=临时极, ko=임시극, es=polo provisional, fr=pôle provisoire, de=vorläufiger pol, ru=временный полюс
+
+### dict:meta-index [dictionary]
+Q: Which address does the concept 'meta-index' resolve to, and what are its terms in 8 languages?
+A: address: -
+terms: ja=メタ索引, en=meta index, zh=元索引, ko=메타인덱스, es=metaíndice, fr=méta-index, de=meta-index, ru=метаиндекс
+
+### dict:failure-residual [dictionary]
+Q: Which address does the concept 'failure-residual' resolve to, and what are its terms in 8 languages?
+A: address: -
+terms: ja=失敗残差, en=failure residual, zh=失效残差, ko=실패 잔차, es=residuo de falla, fr=résidu d'échec, de=fehlerrest, ru=остаток отказа
+
+### dict:gleaning [dictionary]
+Q: Which address does the concept 'gleaning' resolve to, and what are its terms in 8 languages?
+A: address: provisional-entry-work
+terms: ja=落穂拾い, en=gleaning, zh=拾穗, ko=수확, es=recolección, fr=glanage, de=sammeln, ru=сбор
+
+### dict:classification [dictionary]
+Q: Which address does the concept 'classification' resolve to, and what are its terms in 8 languages?
+A: address: -
+terms: ja=分類, en=classification, zh=分类, ko=분류, es=clasificación, fr=classification, de=klassifikation, ru=классификация
+
+### dict:provisional-registration [dictionary]
+Q: Which address does the concept 'provisional-registration' resolve to, and what are its terms in 8 languages?
+A: address: -
+terms: ja=仮登録, en=provisional registration, zh=临时注册, ko=임시 등록, es=registro provisional, fr=enregistrement provisoire, de=vorläufige registrierung, ru=временная регистрация
+
+### dict:manager [dictionary]
+Q: Which address does the concept 'manager' resolve to, and what are its terms in 8 languages?
+A: address: -
+terms: ja=責任者, en=manager, zh=经理, ko=관리자, es=gerente, fr=gestionnaire, de=manager, ru=менеджер
+
+### dict:multilingual [dictionary]
+Q: Which address does the concept 'multilingual' resolve to, and what are its terms in 8 languages?
+A: address: -
+terms: ja=多言語, en=multilingual, zh=多语言, ko=다국어, es=multilingüe, fr=multilingue, de=mehrsprachig, ru=многоязычный
+
+### dict:all-files-token-work [dictionary]
+Q: Which address does the concept 'all-files-token-work' resolve to, and what are its terms in 8 languages?
+A: address: all-files-token-work
+terms: ja=トークン, en=all files token, zh=所有文件令牌, ko=전체 파일 토큰, es=token de todos los archivos, fr=jeton de tous les fichiers, de=alle dateien token, ru=токен всех файлов
+
+### dict:arrival-w-ledger [dictionary]
+Q: Which address does the concept 'arrival-w-ledger' resolve to, and what are its terms in 8 languages?
+A: address: arrival-w-ledger
+terms: ja=仮極, en=arrival w ledger, zh=到达带账本, ko=도착 w 원장, es=llegada con libro mayor, fr=arrivée avec registre, de=ankunft mit ledger, ru=прибытие с книгой
+
+### dict:assert-bitflag [dictionary]
+Q: Which address does the concept 'assert-bitflag' resolve to, and what are its terms in 8 languages?
+A: address: assert-bitflag
+terms: ja=仮極, en=assert bitflag, zh=位标志断言, ko=비트플래그 단언, es=bandera de aserción, fr=drapeau d'assertion, de=assert-bitflag, ru=битфлаг утверждения
+
+### dict:both-zero-df1-w [dictionary]
+Q: Which address does the concept 'both-zero-df1-w' resolve to, and what are its terms in 8 languages?
+A: address: both-zero-df1-w
+terms: ja=両欄零, en=both zero df1 w, zh=df1 w全零, ko=df1 w 모두 0, es=ambos cero df1 w, fr=les deux zéro df1 w, de=beide null df1 w, ru=оба ноль df1 w
+
+### dict:bulk-agent [dictionary]
+Q: Which address does the concept 'bulk-agent' resolve to, and what are its terms in 8 languages?
+A: address: bulk-agent
+terms: ja=エージェント, en=bulk agent, zh=批量代理, ko=대량 에이전트, es=agente masivo, fr=agent en vrac, de=massen-agent, ru=массовый агент
+
+### dict:bulk-binary [dictionary]
+Q: Which address does the concept 'bulk-binary' resolve to, and what are its terms in 8 languages?
+A: address: bulk-binary
+terms: ja=エッジコンパイル, en=bulk binary, zh=批量二进制, ko=대량 바이너리, es=binario masivo, fr=binaire en vrac, de=massen-binary, ru=массовый бинарник
+
+### dict:bulk-carry [dictionary]
+Q: Which address does the concept 'bulk-carry' resolve to, and what are its terms in 8 languages?
+A: address: bulk-carry
+terms: ja=キャリー, en=bulk carry, zh=批量进位, ko=대량 캐리, es=carga masiva, fr=transport en vrac, de=massen-carry, ru=массовый перенос
+
+### dict:bulk-compiler [dictionary]
+Q: Which address does the concept 'bulk-compiler' resolve to, and what are its terms in 8 languages?
+A: address: bulk-compiler
+terms: ja=エンジン, en=bulk compiler, zh=批量编译器, ko=대량 컴파일러, es=compilador masivo, fr=compilateur de masse, de=massen‑compiler, ru=массовый компилятор
+
+### dict:bulk-context [dictionary]
+Q: Which address does the concept 'bulk-context' resolve to, and what are its terms in 8 languages?
+A: address: bulk-context
+terms: ja=コンテキスト, en=bulk context, zh=批量上下文, ko=대량 컨텍스트, es=contexto masivo, fr=contexte de masse, de=massen‑kontext, ru=массовый контекст
+
+### dict:bulk-general-purpose [dictionary]
+Q: Which address does the concept 'bulk-general-purpose' resolve to, and what are its terms in 8 languages?
+A: address: bulk-general-purpose
+terms: ja=エミュレータ, en=bulk general purpose, zh=批量通用, ko=대량 범용, es=propósito general masivo, fr=usage général en vrac, de=massen‑allzweck, ru=массовое общего назначения
+
+### dict:bulk-gradient [dictionary]
+Q: Which address does the concept 'bulk-gradient' resolve to, and what are its terms in 8 languages?
+A: address: bulk-gradient
+terms: ja=チャット題名トークン, en=bulk gradient, zh=批量梯度, ko=대량 그래디언트, es=gradiente masivo, fr=gradient en vrac, de=massen‑gradient, ru=массовый градиент
+
+### dict:bulk-implicitization [dictionary]
+Q: Which address does the concept 'bulk-implicitization' resolve to, and what are its terms in 8 languages?
+A: address: bulk-implicitization
+terms: ja=チャット題名トークン, en=bulk implicitization, zh=批量隐式化, ko=대량 암시화, es=implicitación masiva, fr=implicitation en vrac, de=massen‑implizierung, ru=массовая имплицитация
+
+### dict:bulk-kaggle [dictionary]
+Q: Which address does the concept 'bulk-kaggle' resolve to, and what are its terms in 8 languages?
+A: address: bulk-kaggle
+terms: ja=チャット題名トークン, en=bulk kaggle, zh=批量kaggle, ko=대량 kaggle, es=masivo kaggle, fr=bulk kaggle, de=massen kaggle, ru=массовый kaggle
+
+### dict:bulk-llama [dictionary]
+Q: Which address does the concept 'bulk-llama' resolve to, and what are its terms in 8 languages?
+A: address: bulk-llama
+terms: ja=チャット題名トークン, en=bulk llama, zh=批量llama, ko=대량 llama, es=masivo llama, fr=bulk llama, de=massen llama, ru=массовый llama
+
+### dict:bulk-meta [dictionary]
+Q: Which address does the concept 'bulk-meta' resolve to, and what are its terms in 8 languages?
+A: address: bulk-meta
+terms: ja=カード作成, en=bulk meta, zh=批量meta, ko=대량 meta, es=masivo meta, fr=bulk meta, de=massen meta, ru=массовый meta
+
+### dict:bulk-model [dictionary]
+Q: Which address does the concept 'bulk-model' resolve to, and what are its terms in 8 languages?
+A: address: bulk-model
+terms: ja=チャット題名トークン, en=bulk model, zh=批量model, ko=대량 model, es=masivo model, fr=bulk model, de=massen model, ru=массовый model
+
+### dict:bulk-muse [dictionary]
+Q: Which address does the concept 'bulk-muse' resolve to, and what are its terms in 8 languages?
+A: address: bulk-muse
+terms: ja=サブスク代, en=bulk muse, zh=批量muse, ko=대량 muse, es=masivo muse, fr=bulk muse, de=massen muse, ru=массовый muse
+
+### dict:bulk-process [dictionary]
+Q: Which address does the concept 'bulk-process' resolve to, and what are its terms in 8 languages?
+A: address: bulk-process
+terms: ja=バルク処理, en=bulk process, zh=批量处理, ko=대량 처리, es=procesamiento masivo, fr=traitement en masse, de=Massenverarbeitung, ru=массовая обработка
+
+### dict:bulk-public-key [dictionary]
+Q: Which address does the concept 'bulk-public-key' resolve to, and what are its terms in 8 languages?
+A: address: bulk-public-key
+terms: ja=バルク公開鍵, en=bulk public key, zh=批量公钥, ko=대량 공개키, es=clave pública masiva, fr=clé publique en masse, de=Massenöffentlicher Schlüssel, ru=массовый публичный ключ
+
+### dict:bulk-python [dictionary]
+Q: Which address does the concept 'bulk-python' resolve to, and what are its terms in 8 languages?
+A: address: bulk-python
+terms: ja=バルクPython, en=bulk python, zh=批量Python, ko=대량 파이썬, es=python masivo, fr=python en masse, de=Massen-Python, ru=массовый python
+
+### dict:bulk-soul [dictionary]
+Q: Which address does the concept 'bulk-soul' resolve to, and what are its terms in 8 languages?
+A: address: bulk-soul
+terms: ja=バルクソウル, en=bulk soul, zh=批量灵魂, ko=대량 영혼, es=alma masiva, fr=âme en masse, de=Massenseele, ru=массовая душа
+
+### dict:bulk-space [dictionary]
+Q: Which address does the concept 'bulk-space' resolve to, and what are its terms in 8 languages?
+A: address: bulk-space
+terms: ja=バルクスペース, en=bulk space, zh=批量空间, ko=대량 공간, es=espacio masivo, fr=espace en masse, de=Massenraum, ru=массовое пространство
+
+### dict:bulk-token [dictionary]
+Q: Which address does the concept 'bulk-token' resolve to, and what are its terms in 8 languages?
+A: address: bulk-token
+terms: ja=チャット題名トークン, en=bulk token, zh=批量令牌, ko=대량 토큰, es=token masivo, fr=jeton massif, de=massen-token, ru=массовый токен
+
+### dict:bulk-hypothesis-device [dictionary]
+Q: Which address does the concept 'bulk-hypothesis-device' resolve to, and what are its terms in 8 languages?
+A: address: bulk-hypothesis-device
+terms: ja=チャット題名トークン, en=bulk hypothesis device, zh=批量愿望设备, ko=대량 위시 장치, es=dispositivo de deseo masivo, fr=appareil de souhait en masse, de=massen-wunschgerät, ru=массовое устройство желаний
+
+### dict:cayley-hamilton-hook [dictionary]
+Q: Which address does the concept 'cayley-hamilton-hook' resolve to, and what are its terms in 8 languages?
+A: address: cayley-hamilton-hook
+terms: ja=リモデリング, en=cayley hamilton hook, zh=凯莱-汉密尔顿钩, ko=케일리-해밀턴 훅, es=gancho cayley-hamilton, fr=crochet cayley-hamilton, de=cayley-hamilton-haken, ru=крюк кэйли-германа
+
+### dict:chatgpt-share-extraction [dictionary]
+Q: Which address does the concept 'chatgpt-share-extraction' resolve to, and what are its terms in 8 languages?
+A: address: chatgpt-share-extraction
+terms: ja=上限無限, en=chatgpt share extraction, zh=chatgpt 分享提取, ko=chatgpt 공유 추출, es=extracción de compartición chatgpt, fr=extraction de partage chatgpt, de=chatgpt teilungs-extraktion, ru=извлечение общего доступа chatgpt
+
+### dict:column-weight-sweep [dictionary]
+Q: Which address does the concept 'column-weight-sweep' resolve to, and what are its terms in 8 languages?
+A: address: column-weight-sweep
+terms: ja=以下, en=column weight sweep, zh=列权重扫描, ko=열 가중치 스윕, es=barrido de peso de columna, fr=balayage du poids de colonne, de=spaltengewicht-sweep, ru=просмотр веса столбца
+
+### dict:df2-address-w-identity [dictionary]
+Q: Which address does the concept 'df2-address-w-identity' resolve to, and what are its terms in 8 languages?
+A: address: df2-address-w-identity
+terms: ja=仮極, en=df2 address w identity, zh=df2地址与身份, ko=df2 주소와 아이덴티티, es=df2 dirección con identidad, fr=df2 adresse avec identité, de=df2 adresse mit identität, ru=df2 адрес с идентичностью
+
+### dict:dict-ledger-chain [dictionary]
+Q: Which address does the concept 'dict-ledger-chain' resolve to, and what are its terms in 8 languages?
+A: address: dict-ledger-chain
+terms: ja=ロールバック可能, en=dict ledger chain, zh=字典账本链, ko=사전 원장 체인, es=cadena de libro mayor de diccionario, fr=chaîne de registre de dictionnaire, de=dict-hauptbuch-kette, ru=цепочка словаря реестра
+
+### dict:dom-shared-factor [dictionary]
+Q: Which address does the concept 'dom-shared-factor' resolve to, and what are its terms in 8 languages?
+A: address: dom-shared-factor
+terms: ja=アドレス, en=dom shared factor, zh=域共享因子, ko=도메인 공유 요인, es=factor compartido de dominio, fr=facteur partagé du domaine, de=dom-geteilter faktor, ru=общий фактор домена
+
+### dict:column-carry-multichannel [dictionary]
+Q: Which address does the concept 'column-carry-multichannel' resolve to, and what are its terms in 8 languages?
+A: address: column-carry-multichannel
+terms: ja=仮極, en=element carry multichannel, zh=元素携带多通道, ko=요소 운반 멀티채널, es=multicanal de transporte de elemento, fr=transport d'élément multicanal, de=element-träger-multikanal, ru=мультиканальный перенос элемента
+
+### dict:era-concept-lowrank-tensor [dictionary]
+Q: Which address does the concept 'era-concept-lowrank-tensor' resolve to, and what are its terms in 8 languages?
+A: address: era-concept-lowrank-tensor
+terms: ja=キャリー, en=era concept lowrank tensor, zh=时代概念秩运算张量, ko=시대 개념 랭크 연산 텐서, es=tensor de operación de rango de concepto era, fr=tenseur d'opération de rang de concept d'ère, de=era-konzept-lowrank-tensor, ru=тензор ранкового оператора эпохи
+
+### dict:factor-sign-ternary [dictionary]
+Q: Which address does the concept 'factor-sign-ternary' resolve to, and what are its terms in 8 languages?
+A: address: factor-sign-ternary
+terms: ja=キャリー, en=factor sign ternary, zh=因子符号三元, ko=팩터 부호 삼진, es=signo de factor ternario, fr=signe facteur ternaire, de=faktorzeichen ternär, ru=тернарный знак фактора
+
+### dict:five-year-dormancy [dictionary]
+Q: Which address does the concept 'five-year-dormancy' resolve to, and what are its terms in 8 languages?
+A: address: five-year-dormancy
+terms: ja=タヌ, en=five year dormancy, zh=五年休眠, ko=5년 휴면, es=dormancia de cinco años, fr=dormance cinq ans, de=fünfjähriger ruhezustand, ru=пятилетняя спячка
+
+### dict:general-port-corelib [dictionary]
+Q: Which address does the concept 'general-port-corelib' resolve to, and what are its terms in 8 languages?
+A: address: general-port-corelib
+terms: ja=仮極, en=general port corelib, zh=通用端口库, ko=일반 포트 corelib, es=puerto general corelib, fr=port général corelib, de=allgemeiner port corelib, ru=общий порт corelib
+
+### dict:generation-w-reuse [dictionary]
+Q: Which address does the concept 'generation-w-reuse' resolve to, and what are its terms in 8 languages?
+A: address: generation-w-reuse
+terms: ja=世代, en=generation w reuse, zh=带复用的生成, ko=재사용이 있는 세대, es=generación con reutilización, fr=génération avec réutilisation, de=generation mit wiederverwendung, ru=поколение с повторным использованием
+
+### dict:intent-distribution-summary [dictionary]
+Q: Which address does the concept 'intent-distribution-summary' resolve to, and what are its terms in 8 languages?
+A: address: intent-distribution-summary
+terms: ja=仮極, en=intent distribution summary, zh=意图分布摘要, ko=의도 배포 요약, es=resumen de distribución de intención, fr=résumé distribution intention, de=absicht verteilungs zusammenfassung, ru=сводка распределения намерений
+
+### dict:intent-onehot-cost [dictionary]
+Q: Which address does the concept 'intent-onehot-cost' resolve to, and what are its terms in 8 languages?
+A: address: intent-onehot-cost
+terms: ja=代金, en=intent onehot cost, zh=意图独热成本, ko=인텐트 원핫 비용, es=costo onehot intención, fr=coût onehot intention, de=intent onehot kosten, ru=стоимость onehot намерения
+
+### dict:intent-representative-carry [dictionary]
+Q: Which address does the concept 'intent-representative-carry' resolve to, and what are its terms in 8 languages?
+A: address: intent-representative-carry
+terms: ja=代表携帯, en=intent representative carry, zh=意图代表携带, ko=인텐트 대표 휴대, es=llevar representante intención, fr=transport représentant intention, de=intent vertreter tragen, ru=перенос представителя намерения
+
+### dict:provisional-entry-work [dictionary]
+Q: Which address does the concept 'provisional-entry-work' resolve to, and what are its terms in 8 languages?
+A: address: provisional-entry-work
+terms: ja=コンテキスト, en=provisional entry work, zh=上下文, ko=컨텍스트, es=contexto, fr=contexte, de=kontext, ru=контекст
+
+### dict:corelib-node [dictionary]
+Q: Which address does the concept 'corelib-node' resolve to, and what are its terms in 8 languages?
+A: address: corelib-node
+terms: ja=バイト, en=corelib node, zh=字节, ko=바이트, es=byte, fr=octet, de=byte, ru=байт
+
+### dict:leaf-self-adjoint [dictionary]
+Q: Which address does the concept 'leaf-self-adjoint' resolve to, and what are its terms in 8 languages?
+A: address: leaf-self-adjoint
+terms: ja=クアッドツリーリーフ, en=leaf self adjoint, zh=叶自伴, ko=잎 자체 수반, es=hoja autoadjunta, fr=feuille autoadjoint, de=blatt selbstadjungiert, ru=лист самосопряжённый
+
+### dict:linkbin-mode-axis-ledger [dictionary]
+Q: Which address does the concept 'linkbin-mode-axis-ledger' resolve to, and what are its terms in 8 languages?
+A: address: linkbin-mode-axis-ledger
+terms: ja=アドレス重, en=linkbin mode axis ledger, zh=链接模式轴分类账, ko=linkbin 모드 축 원장, es=registro de eje modo linkbin, fr=registre d'axe mode linkbin, de=linkbin-modus-achsbuch, ru=журнал оси режима linkbin
+
+### dict:nl-meta-search-room [dictionary]
+Q: Which address does the concept 'nl-meta-search-room' resolve to, and what are its terms in 8 languages?
+A: address: nl-meta-search-room
+terms: ja=エスカレーション, en=nl meta search room, zh=nl 元搜索室, ko=nl 메타 검색 방, es=sala de búsqueda meta nl, fr=salle de recherche méta nl, de=nl meta-suchraum, ru=комната метапоиска nl
+
+### dict:numeric-experiment-default [dictionary]
+Q: Which address does the concept 'numeric-experiment-default' resolve to, and what are its terms in 8 languages?
+A: address: numeric-experiment-default
+terms: ja=仮極, en=numeric experiment default, zh=数值实验默认, ko=수치 실험 기본값, es=predeterminado de experimento numérico, fr=défaut d'expérience numérique, de=numerisches experiment standard, ru=по умолчанию численного эксперимента
+
+### dict:orthogonal-convolution [dictionary]
+Q: Which address does the concept 'orthogonal-convolution' resolve to, and what are its terms in 8 languages?
+A: address: orthogonal-convolution
+terms: ja=エスカレーション, en=orthogonal convolution, zh=正交卷积, ko=직교 컨볼루션, es=convolución ortogonal, fr=convolution orthogonale, de=orthogonale konvolution, ru=ортогональная свёртка
+
+### dict:permutation-ledger [dictionary]
+Q: Which address does the concept 'permutation-ledger' resolve to, and what are its terms in 8 languages?
+A: address: permutation-ledger
+terms: ja=未認定, en=permutation ledger, zh=置换分类账, ko=순열 원장, es=registro de permutación, fr=registre de permutation, de=Permutationbuch, ru=журнал перестановок
+
+### dict:model-pilot [dictionary]
+Q: Which address does the concept 'model-pilot' resolve to, and what are its terms in 8 languages?
+A: address: model-pilot
+terms: ja=未認定, en=model pilot, zh=model 试点, ko=플라모 파일럿, es=piloto model, fr=pilote model, de=model-pilot, ru=пламо пилот
+
+### dict:node-remove-insert [dictionary]
+Q: Which address does the concept 'node-remove-insert' resolve to, and what are its terms in 8 languages?
+A: address: node-remove-insert
+terms: ja=タイムスタンプ順, en=node remove insert, zh=杆 删除 插入, ko=폴 제거 삽입, es=eliminar insertar poste, fr=supprimer insérer poteau, de=pfosten entfernen einfügen, ru=удалить вставить столб
+
+### dict:node-todo-ledger [dictionary]
+Q: Which address does the concept 'node-todo-ledger' resolve to, and what are its terms in 8 languages?
+A: address: node-todo-ledger
+terms: ja=オプション, en=node todo ledger, zh=杆 待办 分类账, ko=폴 할일 원장, es=pendiente poste libro, fr=poste à faire registre, de=pfosten todo hbd, ru=пост задачи журнал
+
+### dict:provisional-immediate-register [dictionary]
+Q: Which address does the concept 'provisional-immediate-register' resolve to, and what are its terms in 8 languages?
+A: address: provisional-immediate-register
+terms: ja=カード書, en=provisional immediate register, zh=临时 立即 注册, ko=임시 즉시 등록, es=registro inmediato provisional, fr=enregistrement immédiat provisoire, de=vorläufig sofort registrieren, ru=временная немедленная регистрация
+
+### dict:quadrant-overwrite [dictionary]
+Q: Which address does the concept 'quadrant-overwrite' resolve to, and what are its terms in 8 languages?
+A: address: quadrant-overwrite
+terms: ja=ロールバック, en=quadrant overwrite, zh=象限 覆盖, ko=사분면 덮어쓰기, es=sobrescribir cuadrante, fr=écraser quadrant, de=quadrant überschreiben, ru=перезаписать квадрант
+
+### dict:query-dictionary-carry [dictionary]
+Q: Which address does the concept 'query-dictionary-carry' resolve to, and what are its terms in 8 languages?
+A: address: query-dictionary-carry
+terms: ja=仮極, en=query dictionary carry, zh=查询字典携带, ko=쿼리 사전 캐리, es=consulta diccionario llevar, fr=requête dictionnaire transport, de=abfrage wörterbuch tragen, ru=запрос словарь перенос
+
+### dict:lowrank-chain-2026-12-21 [dictionary]
+Q: Which address does the concept 'lowrank-chain-2026-12-21' resolve to, and what are its terms in 8 languages?
+A: address: lowrank-chain-2026-12-21
+terms: ja=仮極, en=lowrank chain 2026 12 21, zh=lowrank 链 2026-12-21, ko=lowrank 체인 2026-12-21, es=cadena lowrank 2026-12-21, fr=chaîne lowrank 2026-12-21, de=lowrank kette 2026-12-21, ru=цепочка lowrank 2026-12-21
+
+### dict:lowrank-column-separated-address [dictionary]
+Q: Which address does the concept 'lowrank-column-separated-address' resolve to, and what are its terms in 8 languages?
+A: address: lowrank-column-separated-address
+terms: ja=仮極, en=lowrank column separated address, zh=lowrank 列分隔地址, ko=lowrank 열 구분 주소, es=dirección separada por columnas lowrank, fr=adresse séparée par colonne lowrank, de=lowrank spalten getrennte adresse, ru=адрес с разделением колонок lowrank
+
+### dict:lowrank-compression-empty [dictionary]
+Q: Which address does the concept 'lowrank-compression-empty' resolve to, and what are its terms in 8 languages?
+A: address: lowrank-compression-empty
+terms: ja=世代, en=lowrank compression empty, zh=lowrank 压缩 空, ko=lowrank 압축 비어있음, es=compresión vacía lowrank, fr=compression vide lowrank, de=lowrank kompression leer, ru=сжатие пусто lowrank
+
+### dict:lowrank-compression-ledger [dictionary]
+Q: Which address does the concept 'lowrank-compression-ledger' resolve to, and what are its terms in 8 languages?
+A: address: lowrank-compression-ledger
+terms: ja=仮極, en=lowrank compression ledger, zh=lowrank 压缩 分类账, ko=lowrank 압축 원장, es=libro mayor compresión lowrank, fr=grand livre compression lowrank, de=lowrank kompression ledger, ru=журнал сжатия lowrank
+
+### dict:lowrank-compression-meta-index [dictionary]
+Q: Which address does the concept 'lowrank-compression-meta-index' resolve to, and what are its terms in 8 languages?
+A: address: lowrank-compression-meta-index
+terms: ja=メタ索引, en=meta index, zh=元索引, ko=메타 인덱스, es=índice meta, fr=indice méta, de=meta-index, ru=мета‑индекс
+
+### dict:lowrank-meta-no-template [dictionary]
+Q: Which address does the concept 'lowrank-meta-no-template' resolve to, and what are its terms in 8 languages?
+A: address: lowrank-meta-no-template
+terms: ja=仮極, en=no template, zh=无模板, ko=템플릿 없음, es=sin plantilla, fr=sans modèle, de=ohne vorlage, ru=без шаблона
+
+### dict:lowrank-name-slug [dictionary]
+Q: Which address does the concept 'lowrank-name-slug' resolve to, and what are its terms in 8 languages?
+A: address: lowrank-name-slug
+terms: ja=仮極, en=name slug, zh=名称别名, ko=이름 슬러그, es=slug de nombre, fr=slug de nom, de=namens‑slug, ru=имя‑слуг
+
+### dict:rollback-operator-eigenspace [dictionary]
+Q: Which address does the concept 'rollback-operator-eigenspace' resolve to, and what are its terms in 8 languages?
+A: address: rollback-operator-eigenspace
+terms: ja=ロールバック作用素固有空間, en=eigenspace, zh=特征空间, ko=고유공간, es=espacio propio, fr=espace propre, de=eigenraum, ru=собственное пространство
+
+### dict:san-node-bundle [dictionary]
+Q: Which address does the concept 'san-node-bundle' resolve to, and what are its terms in 8 languages?
+A: address: san-node-bundle
+terms: ja=セル極, en=cell node, zh=细胞极, ko=셀 극, es=polo celular, fr=pôle cellulaire, de=zellpol, ru=клеточный полюс
+
+### dict:tall-screenshot-autoheight [dictionary]
+Q: Which address does the concept 'tall-screenshot-autoheight' resolve to, and what are its terms in 8 languages?
+A: address: tall-screenshot-autoheight
+terms: ja=ロングスクリーンショット自動高さ, en=tall screenshot autoheight, zh=长截图自动高度, ko=긴 스크린샷 자동 높이, es=captura pantalla alta automática, fr=capture d'écran haute auto, de=hoher screenshot automatische höhe, ru=высокий скриншот авто высота
+
+### dict:two-stage-name-residual [dictionary]
+Q: Which address does the concept 'two-stage-name-residual' resolve to, and what are its terms in 8 languages?
+A: address: two-stage-name-residual
+terms: ja=二段検索, en=two stage name residual, zh=两阶段名称残差, ko=두 단계 이름 잔차, es=residual de nombre de dos etapas, fr=résidu de nom à deux étapes, de=zweistufiger namen residual, ru=остаток имени двух этапов
+
+### dict:two-stage-natural-query [dictionary]
+Q: Which address does the concept 'two-stage-natural-query' resolve to, and what are its terms in 8 languages?
+A: address: two-stage-natural-query
+terms: ja=二段自然クエリ, en=two stage natural query, zh=两阶段自然查询, ko=두 단계 자연 쿼리, es=consulta natural de dos etapas, fr=requête naturelle à deux étapes, de=zweistufige natürliche abfrage, ru=двухэтапный естественный запрос
+
+### dict:webkit-visibility [dictionary]
+Q: Which address does the concept 'webkit-visibility' resolve to, and what are its terms in 8 languages?
+A: address: webkit-visibility
+terms: ja=webkit 可視性, en=webkit visibility, zh=webkit 可见性, ko=webkit 가시성, es=visibilidad webkit, fr=visibilité webkit, de=webkit sichtbarkeit, ru=видимость webkit
+
+### bench:okurigana:直交畳み込み [bench]
+Q: Meta-search query (okurigana layer): 直交畳み込み
+A: expected top address: orthogonal-convolution
+
+### bench:okurigana:直交畳み込 [bench]
+Q: Meta-search query (okurigana layer): 直交畳み込
+A: expected top address: orthogonal-convolution
+
+### bench:okurigana:畳み込み [bench]
+Q: Meta-search query (okurigana layer): 畳み込み
+A: expected top address: orthogonal-convolution
+
+### bench:plural:convolutions [bench]
+Q: Meta-search query (plural layer): convolutions
+A: expected top address: orthogonal-convolution
+
+### bench:plural:indices [bench]
+Q: Meta-search query (plural layer): indices
+A: expected top address: lowrank-compression-meta-index
+
+### bench:plural:dictionaries [bench]
+Q: Meta-search query (plural layer): dictionaries
+A: expected top address: dictionary-graph-stream
+
+### bench:plural:summaries [bench]
+Q: Meta-search query (plural layer): summaries
+A: expected top address: summary-carry
+
+### bench:plural:experiments [bench]
+Q: Meta-search query (plural layer): experiments
+A: expected top address: numeric-experiment-default
+
+### bench:plural:matrices [bench]
+Q: Meta-search query (plural layer): matrices
+A: expected top address: matrix-1x2
+
+### bench:plural:tokens [bench]
+Q: Meta-search query (plural layer): tokens
+A: expected top address: chat-history-line-tokens
+
+### bench:plural:nodes [bench]
+Q: Meta-search query (plural layer): nodes
+A: expected top address: orthogonal-nodes
+
+### bench:typo:orthgonal-convolution [bench]
+Q: Meta-search query (typo layer): orthgonal-convolution
+A: expected top address: orthogonal-convolution
+
+### bench:typo:bulk-tokn [bench]
+Q: Meta-search query (typo layer): bulk-tokn
+A: expected top address: bulk-token
+
+### bench:typo:fuzzy-meta-searh [bench]
+Q: Meta-search query (typo layer): fuzzy-meta-searh
+A: expected top address: fuzzy-meta-search
+
+### bench:typo:provisional-immediate-regster [bench]
+Q: Meta-search query (typo layer): provisional-immediate-regster
+A: expected top address: provisional-immediate-register
+
+### bench:typo:meta-index-remdel [bench]
+Q: Meta-search query (typo layer): meta-index-remdel
+A: expected top address: meta-index-remodel
+
+### bench:typo:elemnt-carry [bench]
+Q: Meta-search query (typo layer): elemnt-carry
+A: expected top address: column-carry-multichannel
+
+### bench:typo:rankpo [bench]
+Q: Meta-search query (typo layer): rankpo
+A: expected top address: *lowrank*
+
+### bench:typo:chat-history-line-token [bench]
+Q: Meta-search query (typo layer): chat-history-line-token
+A: expected top address: chat-history-line-tokens
+
+### bench:exact:token [bench]
+Q: Meta-search query (exact layer): token
+A: expected top address: token
+
+### bench:exact:bulk [bench]
+Q: Meta-search query (exact layer): bulk
+A: expected top address: bulk
+
+### bench:exact:直交畳込み [bench]
+Q: Meta-search query (exact layer): 直交畳込み
+A: expected top address: 直交畳込み
+
+### bench:exact:チャット履歴 [bench]
+Q: Meta-search query (exact layer): チャット履歴
+A: expected top address: チャット履歴
+
+### bench:nonsense:xyzqq [bench]
+Q: Meta-search query (nonsense layer): xyzqq
+A: expected top address: (no rows)
+
+### bench:nonsense:qqqzz [bench]
+Q: Meta-search query (nonsense layer): qqqzz
+A: expected top address: (no rows)
+
+### bench:nonsense:zzzzqq [bench]
+Q: Meta-search query (nonsense layer): zzzzqq
+A: expected top address: (no rows)
+
+### addr:1x1-simd [address]
+Q: What is the address record for '1x1-simd'?
+A: name: 1x1-simd
+kind: card
+fingerprint: 44ebf2c1
+bytes: 341
+
+### addr:abstract-exec [address]
+Q: What is the address record for 'abstract-exec'?
+A: name: abstract-exec
+kind: card
+fingerprint: f163caa8
+bytes: 1502
+
+### addr:accounting-link [address]
+Q: What is the address record for 'accounting-link'?
+A: name: accounting-link
+kind: card
+fingerprint: 49684088
+bytes: 414
+
+### addr:address-as-value [address]
+Q: What is the address record for 'address-as-value'?
+A: name: address-as-value
+kind: card
+fingerprint: 8d583315
+bytes: 415
+
+### addr:adjacent-pair-compress [address]
+Q: What is the address record for 'adjacent-pair-compress'?
+A: name: adjacent-pair-compress
+kind: card
+fingerprint: 4d2c7210
+bytes: 1294
+
+### addr:adjacent-token-compress [address]
+Q: What is the address record for 'adjacent-token-compress'?
+A: name: adjacent-token-compress
+kind: card
+fingerprint: 33a209ab
+bytes: 1239
+
+### addr:adjoint-c [address]
+Q: What is the address record for 'adjoint-c'?
+A: name: adjoint-c
+kind: card
+fingerprint: 002731c9
+bytes: 1700
+
+### addr:adjoint-carry [address]
+Q: What is the address record for 'adjoint-carry'?
+A: name: adjoint-carry
+kind: card
+fingerprint: a5c33cba
+bytes: 1244
+
+### addr:adjoint-prime-synthesis [address]
+Q: What is the address record for 'adjoint-prime-synthesis'?
+A: name: adjoint-prime-synthesis
+kind: card
+fingerprint: 8548c01d
+bytes: 2180
+
+### addr:adjoint-residual [address]
+Q: What is the address record for 'adjoint-residual'?
+A: name: adjoint-residual
+kind: card
+fingerprint: 3df5f34e
+bytes: 1035
+
+### addr:adjoint-spec [address]
+Q: What is the address record for 'adjoint-spec'?
+A: name: adjoint-spec
+kind: card
+fingerprint: 5ba00689
+bytes: 1516
+
+### addr:agent-speed [address]
+Q: What is the address record for 'agent-speed'?
+A: name: agent-speed
+kind: card
+fingerprint: 210ab001
+bytes: 1218
+
+### addr:ale [address]
+Q: What is the address record for 'ale'?
+A: name: ale
+kind: card
+fingerprint: f46eeef3
+bytes: 1435
+
+### addr:anbun-same-key [address]
+Q: What is the address record for 'anbun-same-key'?
+A: name: anbun-same-key
+kind: card
+fingerprint: c128996b
+bytes: 1397
+
+### addr:antilink-rect [address]
+Q: What is the address record for 'antilink-rect'?
+A: name: antilink-rect
+kind: card
+fingerprint: e5e2cec0
+bytes: 404
+
+### addr:atom-unified [address]
+Q: What is the address record for 'atom-unified'?
+A: name: atom-unified
+kind: card
+fingerprint: 2647af01
+bytes: 301
+
+### addr:axb-input-node [address]
+Q: What is the address record for 'axb-input-node'?
+A: name: axb-input-node
+kind: card
+fingerprint: d9342680
+bytes: 1266
+
+### addr:axb-self-adjoint [address]
+Q: What is the address record for 'axb-self-adjoint'?
+A: name: axb-self-adjoint
+kind: card
+fingerprint: 75236850
+bytes: 1354
+
+### addr:bag-as-node [address]
+Q: What is the address record for 'bag-as-node'?
+A: name: bag-as-node
+kind: card
+fingerprint: 63e15841
+bytes: 1400
+
+### addr:batch-prefix-scan [address]
+Q: What is the address record for 'batch-prefix-scan'?
+A: name: batch-prefix-scan
+kind: card
+fingerprint: 10ff85cb
+bytes: 1196
+
+### addr:batch-request-speedup [address]
+Q: What is the address record for 'batch-request-speedup'?
+A: name: batch-request-speedup
+kind: card
+fingerprint: 83eaf5ca
+bytes: 1187
+
+### addr:batch-scan-sandbox [address]
+Q: What is the address record for 'batch-scan-sandbox'?
+A: name: batch-scan-sandbox
+kind: card
+fingerprint: 57c2634d
+bytes: 967
+
+### addr:batch-trial-all-primes [address]
+Q: What is the address record for 'batch-trial-all-primes'?
+A: name: batch-trial-all-primes
+kind: card
+fingerprint: 088088e9
+bytes: 1446
+
+### addr:bayes-decoder [address]
+Q: What is the address record for 'bayes-decoder'?
+A: name: bayes-decoder
+kind: card
+fingerprint: 9b6e3abf
+bytes: 371
+
+### addr:bidir-beam-scan [address]
+Q: What is the address record for 'bidir-beam-scan'?
+A: name: bidir-beam-scan
+kind: card
+fingerprint: 7510fa01
+bytes: 937
+
+### addr:bidir-driver [address]
+Q: What is the address record for 'bidir-driver'?
+A: name: bidir-driver
+kind: card
+fingerprint: 99393455
+bytes: 694
+
+### addr:bit-table [address]
+Q: What is the address record for 'bit-table'?
+A: name: bit-table
+kind: card
+fingerprint: b325ca42
+bytes: 1061
+
+### addr:block-unitize [address]
+Q: What is the address record for 'block-unitize'?
+A: name: block-unitize
+kind: card
+fingerprint: 8735eb03
+bytes: 1137
+
+### addr:boundary-file-update [address]
+Q: What is the address record for 'boundary-file-update'?
+A: name: boundary-file-update
+kind: card
+fingerprint: edd5821b
+bytes: 373
+
+### addr:boundary-reduction-proof [address]
+Q: What is the address record for 'boundary-reduction-proof'?
+A: name: boundary-reduction-proof
+kind: card
+fingerprint: fa1214cd
+bytes: 373
+
+### addr:byte-fallback-price [address]
+Q: What is the address record for 'byte-fallback-price'?
+A: name: byte-fallback-price
+kind: card
+fingerprint: b1adba11
+bytes: 1248
+
+### addr:byte-fallback-lowrank [address]
+Q: What is the address record for 'byte-fallback-lowrank'?
+A: name: byte-fallback-lowrank
+kind: card
+fingerprint: aae1590b
+bytes: 1669
+
+### addr:card-orthogonalization [address]
+Q: What is the address record for 'card-orthogonalization'?
+A: name: card-orthogonalization
+kind: card
+fingerprint: 265c2130
+bytes: 686
+
+### addr:carry-combinations [address]
+Q: What is the address record for 'carry-combinations'?
+A: name: carry-combinations
+kind: card
+fingerprint: a542027c
+bytes: 1510
+
+### addr:carry-link [address]
+Q: What is the address record for 'carry-link'?
+A: name: carry-link
+kind: card
+fingerprint: a3d0dd9b
+bytes: 1225
+
+### addr:carry-recursion [address]
+Q: What is the address record for 'carry-recursion'?
+A: name: carry-recursion
+kind: card
+fingerprint: 2bf7f587
+bytes: 1428
+
+### addr:chain-unitization [address]
+Q: What is the address record for 'chain-unitization'?
+A: name: chain-unitization
+kind: card
+fingerprint: 2ed96047
+bytes: 1087
+
+### addr:chat3tok-stream [address]
+Q: What is the address record for 'chat3tok-stream'?
+A: name: chat3tok-stream
+kind: card
+fingerprint: def13ca9
+bytes: 1382
+
+### addr:cheap-jump-space [address]
+Q: What is the address record for 'cheap-jump-space'?
+A: name: cheap-jump-space
+kind: card
+fingerprint: 34ac0503
+bytes: 1227
+
+### addr:chrome-elf [address]
+Q: What is the address record for 'chrome-elf'?
+A: name: chrome-elf
+kind: card
+fingerprint: e3b2e25e
+bytes: 2765
+
+### addr:chrome-node-orthoconv [address]
+Q: What is the address record for 'chrome-node-orthoconv'?
+A: name: chrome-node-orthoconv
+kind: card
+fingerprint: 7ab517c5
+bytes: 2114
+
+### addr:cifar-stack [address]
+Q: What is the address record for 'cifar-stack'?
+A: name: cifar-stack
+kind: card
+fingerprint: f98b0e3e
+bytes: 352
+
+### addr:cipher-pub-orthopoles [address]
+Q: What is the address record for 'cipher-pub-orthopoles'?
+A: name: cipher-pub-orthopoles
+kind: card
+fingerprint: dce1934d
+bytes: 905
+
+### addr:cipher-std-basis [address]
+Q: What is the address record for 'cipher-std-basis'?
+A: name: cipher-std-basis
+kind: card
+fingerprint: 2f278b37
+bytes: 1091
+
+### addr:code-device [address]
+Q: What is the address record for 'code-device'?
+A: name: code-device
+kind: card
+fingerprint: 169643a5
+bytes: 731
+
+### addr:common-space [address]
+Q: What is the address record for 'common-space'?
+A: name: common-space
+kind: card
+fingerprint: 698da469
+bytes: 1121
+
+### addr:complete-bag-as-node [address]
+Q: What is the address record for 'complete-bag-as-node'?
+A: name: complete-bag-as-node
+kind: card
+fingerprint: d482a9cb
+bytes: 994
+
+### addr:complex-image [address]
+Q: What is the address record for 'complex-image'?
+A: name: complex-image
+kind: card
+fingerprint: 19e65290
+bytes: 950
+
+### addr:composite-adjoint [address]
+Q: What is the address record for 'composite-adjoint'?
+A: name: composite-adjoint
+kind: card
+fingerprint: 9e0ac3f3
+bytes: 1027
+
+### addr:composites-of-composites [address]
+Q: What is the address record for 'composites-of-composites'?
+A: name: composites-of-composites
+kind: card
+fingerprint: d1d895eb
+bytes: 808
+
+### addr:compressed-predict [address]
+Q: What is the address record for 'compressed-predict'?
+A: name: compressed-predict
+kind: card
+fingerprint: 28f2cee3
+bytes: 313
+
+### addr:context-dict-compress [address]
+Q: What is the address record for 'context-dict-compress'?
+A: name: context-dict-compress
+kind: card
+fingerprint: f2fdd4dc
+bytes: 1328
+
+### addr:context-infinity [address]
+Q: What is the address record for 'context-infinity'?
+A: name: context-infinity
+kind: card
+fingerprint: 25aeaf78
+bytes: 1393
+
+### addr:context-matrix-carry [address]
+Q: What is the address record for 'context-matrix-carry'?
+A: name: context-matrix-carry
+kind: card
+fingerprint: 6d690fbd
+bytes: 476
+
+### addr:convexity-boundary [address]
+Q: What is the address record for 'convexity-boundary'?
+A: name: convexity-boundary
+kind: card
+fingerprint: ef6c33e6
+bytes: 435
+
+### addr:coord-boundary [address]
+Q: What is the address record for 'coord-boundary'?
+A: name: coord-boundary
+kind: card
+fingerprint: d1917365
+bytes: 383
+
+### addr:crosstalk-geometric-axes [address]
+Q: What is the address record for 'crosstalk-geometric-axes'?
+A: name: crosstalk-geometric-axes
+kind: card
+fingerprint: f2b2e20c
+bytes: 1062
+
+### addr:crosstalk-pointer [address]
+Q: What is the address record for 'crosstalk-pointer'?
+A: name: crosstalk-pointer
+kind: card
+fingerprint: 14a64c08
+bytes: 342
+
+### addr:cycling-ch [address]
+Q: What is the address record for 'cycling-ch'?
+A: name: cycling-ch
+kind: card
+fingerprint: 90782a8d
+bytes: 1121
+
+### addr:dark-edge [address]
+Q: What is the address record for 'dark-edge'?
+A: name: dark-edge
+kind: card
+fingerprint: 83af40ca
+bytes: 724
+
+### addr:data-as-c [address]
+Q: What is the address record for 'data-as-c'?
+A: name: data-as-c
+kind: card
+fingerprint: 872ca911
+bytes: 1351
+
+### addr:db-compression-bench [address]
+Q: What is the address record for 'db-compression-bench'?
+A: name: db-compression-bench
+kind: card
+fingerprint: d963c05e
+bytes: 2583
+
+### addr:dict-scale-cliff [address]
+Q: What is the address record for 'dict-scale-cliff'?
+A: name: dict-scale-cliff
+kind: card
+fingerprint: f2b602b3
+bytes: 1228
+
+### addr:dictionary-graph-stream [address]
+Q: What is the address record for 'dictionary-graph-stream'?
+A: name: dictionary-graph-stream
+kind: card
+fingerprint: 456d0408
+bytes: 665
+
+### addr:digit-decomp [address]
+Q: What is the address record for 'digit-decomp'?
+A: name: digit-decomp
+kind: card
+fingerprint: af4b7f5a
+bytes: 1155
+
+### addr:display-dict-100gen [address]
+Q: What is the address record for 'display-dict-100gen'?
+A: name: display-dict-100gen
+kind: card
+fingerprint: 2d809d9e
+bytes: 1066
+
+### addr:display-dict-tiles [address]
+Q: What is the address record for 'display-dict-tiles'?
+A: name: display-dict-tiles
+kind: card
+fingerprint: 877a5340
+bytes: 1093
+
+### addr:display-rollback [address]
+Q: What is the address record for 'display-rollback'?
+A: name: display-rollback
+kind: card
+fingerprint: 78a8463f
+bytes: 1044
+
+### addr:division-as-adjoint [address]
+Q: What is the address record for 'division-as-adjoint'?
+A: name: division-as-adjoint
+kind: card
+fingerprint: cecee7f4
+bytes: 2141
+
+### addr:dma-store [address]
+Q: What is the address record for 'dma-store'?
+A: name: dma-store
+kind: card
+fingerprint: 5518fef2
+bytes: 715
+
+### addr:driver-layer [address]
+Q: What is the address record for 'driver-layer'?
+A: name: driver-layer
+kind: card
+fingerprint: 53bab722
+bytes: 727
+
+### addr:dynamic-edges [address]
+Q: What is the address record for 'dynamic-edges'?
+A: name: dynamic-edges
+kind: card
+fingerprint: e7bb5bfb
+bytes: 1188
+
+### addr:edge-path [address]
+Q: What is the address record for 'edge-path'?
+A: name: edge-path
+kind: card
+fingerprint: 5e1561c3
+bytes: 1147
+
+### addr:edge-residual [address]
+Q: What is the address record for 'edge-residual'?
+A: name: edge-residual
+kind: card
+fingerprint: 32c2219a
+bytes: 1147
+
+### addr:edge2elf [address]
+Q: What is the address record for 'edge2elf'?
+A: name: edge2elf
+kind: card
+fingerprint: 04badca3
+bytes: 232
+
+### addr:eigenspace-1024 [address]
+Q: What is the address record for 'eigenspace-1024'?
+A: name: eigenspace-1024
+kind: card
+fingerprint: ff8a70a4
+bytes: 1118
+
+### addr:elf-blob-exec-token [address]
+Q: What is the address record for 'elf-blob-exec-token'?
+A: name: elf-blob-exec-token
+kind: card
+fingerprint: 73d03c77
+bytes: 2713
+
+### addr:elf-display [address]
+Q: What is the address record for 'elf-display'?
+A: name: elf-display
+kind: card
+fingerprint: 60c21365
+bytes: 1359
+
+### addr:elf2edge [address]
+Q: What is the address record for 'elf2edge'?
+A: name: elf2edge
+kind: card
+fingerprint: 8b8c6883
+bytes: 1737
+
+### addr:entrance-route-student [address]
+Q: What is the address record for 'entrance-route-student'?
+A: name: entrance-route-student
+kind: card
+fingerprint: 3e006481
+bytes: 1000
+
+### addr:error-carry [address]
+Q: What is the address record for 'error-carry'?
+A: name: error-carry
+kind: card
+fingerprint: 49ba59d8
+bytes: 475
+
+### addr:esc-gate-idempotent [address]
+Q: What is the address record for 'esc-gate-idempotent'?
+A: name: esc-gate-idempotent
+kind: card
+fingerprint: 396949e2
+bytes: 3403
+
+### addr:euler-space-closure [address]
+Q: What is the address record for 'euler-space-closure'?
+A: name: euler-space-closure
+kind: card
+fingerprint: 54da0d31
+bytes: 1148
+
+### addr:execve-edge2elf [address]
+Q: What is the address record for 'execve-edge2elf'?
+A: name: execve-edge2elf
+kind: card
+fingerprint: 3d7f84bf
+bytes: 1392
+
+### addr:exponent-eigenspace [address]
+Q: What is the address record for 'exponent-eigenspace'?
+A: name: exponent-eigenspace
+kind: card
+fingerprint: 077591aa
+bytes: 1177
+
+### addr:extlib-compiler [address]
+Q: What is the address record for 'extlib-compiler'?
+A: name: extlib-compiler
+kind: card
+fingerprint: 8788ddea
+bytes: 294
+
+### addr:factor-1x2 [address]
+Q: What is the address record for 'factor-1x2'?
+A: name: factor-1x2
+kind: card
+fingerprint: 2b529dd8
+bytes: 1116
+
+### addr:factor-cubic-crosstalk [address]
+Q: What is the address record for 'factor-cubic-crosstalk'?
+A: name: factor-cubic-crosstalk
+kind: card
+fingerprint: a07b069d
+bytes: 1543
+
+### addr:factor-huge-prime [address]
+Q: What is the address record for 'factor-huge-prime'?
+A: name: factor-huge-prime
+kind: card
+fingerprint: 73fc99af
+bytes: 1023
+
+### addr:factor-orthoconv [address]
+Q: What is the address record for 'factor-orthoconv'?
+A: name: factor-orthoconv
+kind: card
+fingerprint: 6ada48c3
+bytes: 1512
+
+### addr:factor-recovery [address]
+Q: What is the address record for 'factor-recovery'?
+A: name: factor-recovery
+kind: card
+fingerprint: f2a1658f
+bytes: 1185
+
+### addr:factor-semiprime [address]
+Q: What is the address record for 'factor-semiprime'?
+A: name: factor-semiprime
+kind: card
+fingerprint: 356aaccb
+bytes: 1013
+
+### addr:factoring-edge [address]
+Q: What is the address record for 'factoring-edge'?
+A: name: factoring-edge
+kind: card
+fingerprint: 97de7bb2
+bytes: 1267
+
+### addr:factoring-sparse-edge [address]
+Q: What is the address record for 'factoring-sparse-edge'?
+A: name: factoring-sparse-edge
+kind: card
+fingerprint: 66541b99
+bytes: 1244
+
+### addr:factoring-spec [address]
+Q: What is the address record for 'factoring-spec'?
+A: name: factoring-spec
+kind: card
+fingerprint: 67a4975a
+bytes: 1385
+
+### addr:factorization-as-eigendecomposition [address]
+Q: What is the address record for 'factorization-as-eigendecomposition'?
+A: name: factorization-as-eigendecomposition
+kind: card
+fingerprint: 7ee4f16f
+bytes: 1628
+
+### addr:factorization-edge [address]
+Q: What is the address record for 'factorization-edge'?
+A: name: factorization-edge
+kind: card
+fingerprint: ec824040
+bytes: 1113
+
+### addr:fallback-model-input [address]
+Q: What is the address record for 'fallback-model-input'?
+A: name: fallback-model-input
+kind: card
+fingerprint: e578a273
+bytes: 1246
+
+### addr:fermat-giant-primes [address]
+Q: What is the address record for 'fermat-giant-primes'?
+A: name: fermat-giant-primes
+kind: card
+fingerprint: 369e2425
+bytes: 1389
+
+### addr:field-legs [address]
+Q: What is the address record for 'field-legs'?
+A: name: field-legs
+kind: card
+fingerprint: a9349e18
+bytes: 445
+
+### addr:floppy-vm [address]
+Q: What is the address record for 'floppy-vm'?
+A: name: floppy-vm
+kind: card
+fingerprint: f4dde3e5
+bytes: 667
+
+### addr:fuzzy-search [address]
+Q: What is the address record for 'fuzzy-search'?
+A: name: fuzzy-search
+kind: card
+fingerprint: 04d7d696
+bytes: 317
+
+### addr:gen-prime-lowrank [address]
+Q: What is the address record for 'gen-prime-lowrank'?
+A: name: gen-prime-lowrank
+kind: card
+fingerprint: 40a93235
+bytes: 1869
+
+### addr:gen-prime-lowrank-2 [address]
+Q: What is the address record for 'gen-prime-lowrank-2'?
+A: name: gen-prime-lowrank-2
+kind: card
+fingerprint: 65bfd1d8
+bytes: 1613
+
+### addr:generation-store [address]
+Q: What is the address record for 'generation-store'?
+A: name: generation-store
+kind: card
+fingerprint: b2e9885c
+bytes: 1361
+
+### addr:generic-driver [address]
+Q: What is the address record for 'generic-driver'?
+A: name: generic-driver
+kind: card
+fingerprint: 88cd84ee
+bytes: 1191
+
+### addr:generic-driver-emulator [address]
+Q: What is the address record for 'generic-driver-emulator'?
+A: name: generic-driver-emulator
+kind: card
+fingerprint: d386faa0
+bytes: 1689
+
+### addr:generic-pipe-fuzz [address]
+Q: What is the address record for 'generic-pipe-fuzz'?
+A: name: generic-pipe-fuzz
+kind: card
+fingerprint: 33caab4b
+bytes: 1433
+
+### addr:generic-pipe-lazy [address]
+Q: What is the address record for 'generic-pipe-lazy'?
+A: name: generic-pipe-lazy
+kind: card
+fingerprint: eb8b9c6b
+bytes: 1621
+
+### addr:geoaxis-plane [address]
+Q: What is the address record for 'geoaxis-plane'?
+A: name: geoaxis-plane
+kind: card
+fingerprint: b8556f21
+bytes: 1068
+
+### addr:geometric-cube [address]
+Q: What is the address record for 'geometric-cube'?
+A: name: geometric-cube
+kind: card
+fingerprint: 6f4ef5d3
+bytes: 1131
+
+### addr:gpu-bin-device [address]
+Q: What is the address record for 'gpu-bin-device'?
+A: name: gpu-bin-device
+kind: card
+fingerprint: 8efd0733
+bytes: 1034
+
+### addr:gpu-code-device [address]
+Q: What is the address record for 'gpu-code-device'?
+A: name: gpu-code-device
+kind: card
+fingerprint: 3921b53e
+bytes: 1040
+
+### addr:gpu-device-reference [address]
+Q: What is the address record for 'gpu-device-reference'?
+A: name: gpu-device-reference
+kind: card
+fingerprint: 2d06b6db
+bytes: 1294
+
+### addr:hermitian-factor-route [address]
+Q: What is the address record for 'hermitian-factor-route'?
+A: name: hermitian-factor-route
+kind: card
+fingerprint: f89f09ca
+bytes: 1078
+
+### addr:https-device [address]
+Q: What is the address record for 'https-device'?
+A: name: https-device
+kind: card
+fingerprint: d9740bee
+bytes: 1515
+
+### addr:huge-key [address]
+Q: What is the address record for 'huge-key'?
+A: name: huge-key
+kind: card
+fingerprint: 3eeefb79
+bytes: 1107
+
+### addr:huge-prime [address]
+Q: What is the address record for 'huge-prime'?
+A: name: huge-prime
+kind: card
+fingerprint: 9b9d22b0
+bytes: 1834
+
+### addr:huge-prime-geometry [address]
+Q: What is the address record for 'huge-prime-geometry'?
+A: name: huge-prime-geometry
+kind: card
+fingerprint: b3b7ce4e
+bytes: 1795
+
+### addr:huge-prime-judgment [address]
+Q: What is the address record for 'huge-prime-judgment'?
+A: name: huge-prime-judgment
+kind: card
+fingerprint: 2c795afa
+bytes: 1726
+
+### addr:hyperdiagonal-carry [address]
+Q: What is the address record for 'hyperdiagonal-carry'?
+A: name: hyperdiagonal-carry
+kind: card
+fingerprint: 9f5bb06a
+bytes: 535
+
+### addr:idempotent-carry [address]
+Q: What is the address record for 'idempotent-carry'?
+A: name: idempotent-carry
+kind: card
+fingerprint: bc3030b2
+bytes: 1414
+
+### addr:identity-node-bundle [address]
+Q: What is the address record for 'identity-node-bundle'?
+A: name: identity-node-bundle
+kind: card
+fingerprint: 7d0a7ef6
+bytes: 740
+
+### addr:image-dictionary [address]
+Q: What is the address record for 'image-dictionary'?
+A: name: image-dictionary
+kind: card
+fingerprint: 499f5167
+bytes: 660
+
+### addr:implicit-function [address]
+Q: What is the address record for 'implicit-function'?
+A: name: implicit-function
+kind: card
+fingerprint: d2032ad9
+bytes: 1551
+
+### addr:index-carry [address]
+Q: What is the address record for 'index-carry'?
+A: name: index-carry
+kind: card
+fingerprint: 2dfed2db
+bytes: 1411
+
+### addr:infinite-precision-log [address]
+Q: What is the address record for 'infinite-precision-log'?
+A: name: infinite-precision-log
+kind: card
+fingerprint: 105dea48
+bytes: 1066
+
+### addr:interval-boundaries [address]
+Q: What is the address record for 'interval-boundaries'?
+A: name: interval-boundaries
+kind: card
+fingerprint: 4a5eeb6c
+bytes: 1337
+
+### addr:ipc-generic-driver [address]
+Q: What is the address record for 'ipc-generic-driver'?
+A: name: ipc-generic-driver
+kind: card
+fingerprint: 7a839df3
+bytes: 1047
+
+### addr:kernel-protocol [address]
+Q: What is the address record for 'kernel-protocol'?
+A: name: kernel-protocol
+kind: card
+fingerprint: 25dcf35d
+bytes: 1356
+
+### addr:key-length-1bit [address]
+Q: What is the address record for 'key-length-1bit'?
+A: name: key-length-1bit
+kind: card
+fingerprint: 74919f76
+bytes: 1370
+
+### addr:kissing [address]
+Q: What is the address record for 'kissing'?
+A: name: kissing
+kind: card
+fingerprint: 9da659f2
+bytes: 320
+
+### addr:kv-ch [address]
+Q: What is the address record for 'kv-ch'?
+A: name: kv-ch
+kind: card
+fingerprint: dcfafaa7
+bytes: 361
+
+### addr:kv-round [address]
+Q: What is the address record for 'kv-round'?
+A: name: kv-round
+kind: card
+fingerprint: d52dc1f3
+bytes: 314
+
+### addr:last-boundary-thickness [address]
+Q: What is the address record for 'last-boundary-thickness'?
+A: name: last-boundary-thickness
+kind: card
+fingerprint: cdf7e8fa
+bytes: 1300
+
+### addr:lazy-log-node-factor [address]
+Q: What is the address record for 'lazy-log-node-factor'?
+A: name: lazy-log-node-factor
+kind: card
+fingerprint: 92664e89
+bytes: 1255
+
+### addr:lazy-log-node-search [address]
+Q: What is the address record for 'lazy-log-node-search'?
+A: name: lazy-log-node-search
+kind: card
+fingerprint: 87e1aeee
+bytes: 1032
+
+### addr:librowser [address]
+Q: What is the address record for 'librowser'?
+A: name: librowser
+kind: card
+fingerprint: ed6611b6
+bytes: 829
+
+### addr:light-os [address]
+Q: What is the address record for 'light-os'?
+A: name: light-os
+kind: card
+fingerprint: 5aacbb0f
+bytes: 798
+
+### addr:link-1x1-verify [address]
+Q: What is the address record for 'link-1x1-verify'?
+A: name: link-1x1-verify
+kind: card
+fingerprint: 5b904ea8
+bytes: 1618
+
+### addr:link-atom-load-store [address]
+Q: What is the address record for 'link-atom-load-store'?
+A: name: link-atom-load-store
+kind: card
+fingerprint: 715fdbde
+bytes: 431
+
+### addr:link-foundations [address]
+Q: What is the address record for 'link-foundations'?
+A: name: link-foundations
+kind: card
+fingerprint: 870afea7
+bytes: 1374
+
+### addr:llm-link-attn [address]
+Q: What is the address record for 'llm-link-attn'?
+A: name: llm-link-attn
+kind: card
+fingerprint: 69ba8fa6
+bytes: 493
+
+### addr:lmrap [address]
+Q: What is the address record for 'lmrap'?
+A: name: lmrap
+kind: card
+fingerprint: 8433099e
+bytes: 800
+
+### addr:linkbin-binary [address]
+Q: What is the address record for 'linkbin-binary'?
+A: name: linkbin-binary
+kind: card
+fingerprint: 92e19de7
+bytes: 4411
+
+### addr:linkbin-binary-spec [address]
+Q: What is the address record for 'linkbin-binary-spec'?
+A: name: linkbin-binary-spec
+kind: card
+fingerprint: ee1f73cc
+bytes: 1055
+
+### addr:linkbin-migration-census [address]
+Q: What is the address record for 'linkbin-migration-census'?
+A: name: linkbin-migration-census
+kind: card
+fingerprint: 3de4c17c
+bytes: 3528
+
+### addr:linkbin-phase1-io [address]
+Q: What is the address record for 'linkbin-phase1-io'?
+A: name: linkbin-phase1-io
+kind: card
+fingerprint: e49e3634
+bytes: 2994
+
+### addr:linkbin-phase1-semantics [address]
+Q: What is the address record for 'linkbin-phase1-semantics'?
+A: name: linkbin-phase1-semantics
+kind: card
+fingerprint: 503bf2c8
+bytes: 4153
+
+### addr:linkbin-phase2-sfbuilder [address]
+Q: What is the address record for 'linkbin-phase2-sfbuilder'?
+A: name: linkbin-phase2-sfbuilder
+kind: card
+fingerprint: ab491c56
+bytes: 3442
+
+### addr:loglog-conservation [address]
+Q: What is the address record for 'loglog-conservation'?
+A: name: loglog-conservation
+kind: card
+fingerprint: 798d14ca
+bytes: 1168
+
+### addr:logspace-factor [address]
+Q: What is the address record for 'logspace-factor'?
+A: name: logspace-factor
+kind: card
+fingerprint: d723f97b
+bytes: 1416
+
+### addr:sandbox [address]
+Q: What is the address record for 'sandbox'?
+A: name: sandbox
+kind: card
+fingerprint: c7309683
+bytes: 1288
+
+### addr:sandbox-defrag [address]
+Q: What is the address record for 'sandbox-defrag'?
+A: name: sandbox-defrag
+kind: card
+fingerprint: bc6fe5b0
+bytes: 1103
+
+### addr:sandbox-fragread [address]
+Q: What is the address record for 'sandbox-fragread'?
+A: name: sandbox-fragread
+kind: card
+fingerprint: aa6e46dc
+bytes: 1128
+
+### addr:sandbox-line8 [address]
+Q: What is the address record for 'sandbox-line8'?
+A: name: sandbox-line8
+kind: card
+fingerprint: 731f3b32
+bytes: 1020
+
+### addr:sandbox-linecarry [address]
+Q: What is the address record for 'sandbox-linecarry'?
+A: name: sandbox-linecarry
+kind: card
+fingerprint: a83b607c
+bytes: 1028
+
+### addr:sandbox-mcp [address]
+Q: What is the address record for 'sandbox-mcp'?
+A: name: sandbox-mcp
+kind: card
+fingerprint: 7096933d
+bytes: 1345
+
+### addr:sandbox-mcp-batchfit [address]
+Q: What is the address record for 'sandbox-mcp-batchfit'?
+A: name: sandbox-mcp-batchfit
+kind: card
+fingerprint: a594f806
+bytes: 1152
+
+### addr:sandbox-mcp-session [address]
+Q: What is the address record for 'sandbox-mcp-session'?
+A: name: sandbox-mcp-session
+kind: card
+fingerprint: 69830b11
+bytes: 1307
+
+### addr:sandbox-netdev [address]
+Q: What is the address record for 'sandbox-netdev'?
+A: name: sandbox-netdev
+kind: card
+fingerprint: 5d58b9e1
+bytes: 1336
+
+### addr:sandbox-pipe [address]
+Q: What is the address record for 'sandbox-pipe'?
+A: name: sandbox-pipe
+kind: card
+fingerprint: 7b2bc663
+bytes: 1424
+
+### addr:sandbox-room-rewind [address]
+Q: What is the address record for 'sandbox-room-rewind'?
+A: name: sandbox-room-rewind
+kind: card
+fingerprint: de31b086
+bytes: 1531
+
+### addr:sandbox-rooms [address]
+Q: What is the address record for 'sandbox-rooms'?
+A: name: sandbox-rooms
+kind: card
+fingerprint: 2ebc53a9
+bytes: 1737
+
+### addr:sandbox-rsa [address]
+Q: What is the address record for 'sandbox-rsa'?
+A: name: sandbox-rsa
+kind: card
+fingerprint: b7f3f612
+bytes: 2487
+
+### addr:sandbox-rsa-keyest [address]
+Q: What is the address record for 'sandbox-rsa-keyest'?
+A: name: sandbox-rsa-keyest
+kind: card
+fingerprint: 7afd91f9
+bytes: 1327
+
+### addr:sandbox-rsa-sym [address]
+Q: What is the address record for 'sandbox-rsa-sym'?
+A: name: sandbox-rsa-sym
+kind: card
+fingerprint: 2eceaa56
+bytes: 1346
+
+### addr:sandbox-self-agent [address]
+Q: What is the address record for 'sandbox-self-agent'?
+A: name: sandbox-self-agent
+kind: card
+fingerprint: 47020e3d
+bytes: 2176
+
+### addr:sandbox-self-os [address]
+Q: What is the address record for 'sandbox-self-os'?
+A: name: sandbox-self-os
+kind: card
+fingerprint: c10653a1
+bytes: 2023
+
+### addr:sandbox-store-load [address]
+Q: What is the address record for 'sandbox-store-load'?
+A: name: sandbox-store-load
+kind: card
+fingerprint: 891c8ef7
+bytes: 1568
+
+### addr:matrix-1x2 [address]
+Q: What is the address record for 'matrix-1x2'?
+A: name: matrix-1x2
+kind: card
+fingerprint: f14b4251
+bytes: 1173
+
+### addr:mcp-stream-parser [address]
+Q: What is the address record for 'mcp-stream-parser'?
+A: name: mcp-stream-parser
+kind: card
+fingerprint: 67d484bc
+bytes: 1443
+
+### addr:md-compress [address]
+Q: What is the address record for 'md-compress'?
+A: name: md-compress
+kind: card
+fingerprint: 2bbef193
+bytes: 467
+
+### addr:memory-lowrank [address]
+Q: What is the address record for 'memory-lowrank'?
+A: name: memory-lowrank
+kind: card
+fingerprint: e18257e6
+bytes: 1604
+
+### addr:mersenne-rsa [address]
+Q: What is the address record for 'mersenne-rsa'?
+A: name: mersenne-rsa
+kind: card
+fingerprint: c5f470a4
+bytes: 1085
+
+### addr:meta-index-remodel [address]
+Q: What is the address record for 'meta-index-remodel'?
+A: name: meta-index-remodel
+kind: card
+fingerprint: bfe621e7
+bytes: 4140
+
+### addr:meta-search-name-priority [address]
+Q: What is the address record for 'meta-search-name-priority'?
+A: name: meta-search-name-priority
+kind: card
+fingerprint: 03c11e8a
+bytes: 877
+
+### addr:miller-rabin-pairwise [address]
+Q: What is the address record for 'miller-rabin-pairwise'?
+A: name: miller-rabin-pairwise
+kind: card
+fingerprint: daedc9c0
+bytes: 1163
+
+### addr:mitm-composition [address]
+Q: What is the address record for 'mitm-composition'?
+A: name: mitm-composition
+kind: card
+fingerprint: ae17a443
+bytes: 1129
+
+### addr:monad-node [address]
+Q: What is the address record for 'monad-node'?
+A: name: monad-node
+kind: card
+fingerprint: 6b13da25
+bytes: 2237
+
+### addr:multiagent-research [address]
+Q: What is the address record for 'multiagent-research'?
+A: name: multiagent-research
+kind: card
+fingerprint: 530d7c9f
+bytes: 981
+
+### addr:newline-present-past [address]
+Q: What is the address record for 'newline-present-past'?
+A: name: newline-present-past
+kind: card
+fingerprint: 547730de
+bytes: 1317
+
+### addr:nibble-autoregression [address]
+Q: What is the address record for 'nibble-autoregression'?
+A: name: nibble-autoregression
+kind: card
+fingerprint: 222cec4f
+bytes: 1955
+
+### addr:nibble-entropy [address]
+Q: What is the address record for 'nibble-entropy'?
+A: name: nibble-entropy
+kind: card
+fingerprint: 6a1729b2
+bytes: 1475
+
+### addr:nibble-fixtable [address]
+Q: What is the address record for 'nibble-fixtable'?
+A: name: nibble-fixtable
+kind: card
+fingerprint: 551bdf76
+bytes: 1093
+
+### addr:nibble-onehot [address]
+Q: What is the address record for 'nibble-onehot'?
+A: name: nibble-onehot
+kind: card
+fingerprint: 5ebbc213
+bytes: 1112
+
+### addr:nibble-pair-compress [address]
+Q: What is the address record for 'nibble-pair-compress'?
+A: name: nibble-pair-compress
+kind: card
+fingerprint: ef8d93b6
+bytes: 1213
+
+### addr:nibble-patchain [address]
+Q: What is the address record for 'nibble-patchain'?
+A: name: nibble-patchain
+kind: card
+fingerprint: bea6b0eb
+bytes: 933
+
+### addr:nibble-relchain [address]
+Q: What is the address record for 'nibble-relchain'?
+A: name: nibble-relchain
+kind: card
+fingerprint: 82768ce1
+bytes: 1091
+
+### addr:nibble-reljump [address]
+Q: What is the address record for 'nibble-reljump'?
+A: name: nibble-reljump
+kind: card
+fingerprint: cdd6980a
+bytes: 1206
+
+### addr:node-edge-factor [address]
+Q: What is the address record for 'node-edge-factor'?
+A: name: node-edge-factor
+kind: card
+fingerprint: 18698be6
+bytes: 1194
+
+### addr:offdiag-carry [address]
+Q: What is the address record for 'offdiag-carry'?
+A: name: offdiag-carry
+kind: card
+fingerprint: e65117d9
+bytes: 457
+
+### addr:order-carry-compress [address]
+Q: What is the address record for 'order-carry-compress'?
+A: name: order-carry-compress
+kind: card
+fingerprint: f5bf4fbc
+bytes: 1292
+
+### addr:order-carry-matrix [address]
+Q: What is the address record for 'order-carry-matrix'?
+A: name: order-carry-matrix
+kind: card
+fingerprint: c3f6615f
+bytes: 1455
+
+### addr:order-coding [address]
+Q: What is the address record for 'order-coding'?
+A: name: order-coding
+kind: card
+fingerprint: f1dd148c
+bytes: 1214
+
+### addr:order-index-carry [address]
+Q: What is the address record for 'order-index-carry'?
+A: name: order-index-carry
+kind: card
+fingerprint: b5d0a0d8
+bytes: 1175
+
+### addr:order-infinite [address]
+Q: What is the address record for 'order-infinite'?
+A: name: order-infinite
+kind: card
+fingerprint: 94ecd866
+bytes: 1539
+
+### addr:order-unknown-2p [address]
+Q: What is the address record for 'order-unknown-2p'?
+A: name: order-unknown-2p
+kind: card
+fingerprint: d668881c
+bytes: 1751
+
+### addr:ortho-parallel-scan [address]
+Q: What is the address record for 'ortho-parallel-scan'?
+A: name: ortho-parallel-scan
+kind: card
+fingerprint: aded73ef
+bytes: 1202
+
+### addr:ortho-random-scan [address]
+Q: What is the address record for 'ortho-random-scan'?
+A: name: ortho-random-scan
+kind: card
+fingerprint: 7d075091
+bytes: 1301
+
+### addr:orthogonal-nodes [address]
+Q: What is the address record for 'orthogonal-nodes'?
+A: name: orthogonal-nodes
+kind: card
+fingerprint: 5a9f860b
+bytes: 1695
+
+### addr:pair-factor [address]
+Q: What is the address record for 'pair-factor'?
+A: name: pair-factor
+kind: card
+fingerprint: 81fc205c
+bytes: 1081
+
+### addr:pair-factor-64bit [address]
+Q: What is the address record for 'pair-factor-64bit'?
+A: name: pair-factor-64bit
+kind: card
+fingerprint: d12ba22a
+bytes: 1044
+
+### addr:pair-factor-frontier [address]
+Q: What is the address record for 'pair-factor-frontier'?
+A: name: pair-factor-frontier
+kind: card
+fingerprint: 55ed52d1
+bytes: 1067
+
+### addr:pair-factor-scaling [address]
+Q: What is the address record for 'pair-factor-scaling'?
+A: name: pair-factor-scaling
+kind: card
+fingerprint: fb72f108
+bytes: 1047
+
+### addr:perm-chart [address]
+Q: What is the address record for 'perm-chart'?
+A: name: perm-chart
+kind: card
+fingerprint: 9e5113e9
+bytes: 1658
+
+### addr:node-conv [address]
+Q: What is the address record for 'node-conv'?
+A: name: node-conv
+kind: card
+fingerprint: 30ee3666
+bytes: 1518
+
+### addr:node-man-readme [address]
+Q: What is the address record for 'node-man-readme'?
+A: name: node-man-readme
+kind: card
+fingerprint: cdd61787
+bytes: 3791
+
+### addr:node-rotation [address]
+Q: What is the address record for 'node-rotation'?
+A: name: node-rotation
+kind: card
+fingerprint: 7f47bd04
+bytes: 488
+
+### addr:node-system-integration [address]
+Q: What is the address record for 'node-system-integration'?
+A: name: node-system-integration
+kind: card
+fingerprint: 6b9f9006
+bytes: 4193
+
+### addr:node-hypothesis [address]
+Q: What is the address record for 'node-hypothesis'?
+A: name: node-hypothesis
+kind: card
+fingerprint: e067ccc0
+bytes: 3983
+
+### addr:node-wish3 [address]
+Q: What is the address record for 'node-wish3'?
+A: name: node-wish3
+kind: card
+fingerprint: b9fe32d1
+bytes: 3588
+
+### addr:node-wish4 [address]
+Q: What is the address record for 'node-wish4'?
+A: name: node-wish4
+kind: card
+fingerprint: dc2f3d7c
+bytes: 4798
+
+### addr:pred-residual-decomp [address]
+Q: What is the address record for 'pred-residual-decomp'?
+A: name: pred-residual-decomp
+kind: card
+fingerprint: aa8ba511
+bytes: 2106
+
+### addr:prime-10000 [address]
+Q: What is the address record for 'prime-10000'?
+A: name: prime-10000
+kind: card
+fingerprint: 93158630
+bytes: 1782
+
+### addr:prime-as-1p [address]
+Q: What is the address record for 'prime-as-1p'?
+A: name: prime-as-1p
+kind: card
+fingerprint: 4550d58f
+bytes: 1286
+
+### addr:prime-composites-census [address]
+Q: What is the address record for 'prime-composites-census'?
+A: name: prime-composites-census
+kind: card
+fingerprint: 5af5ddd5
+bytes: 1077
+
+### addr:prime-composites-factor-all [address]
+Q: What is the address record for 'prime-composites-factor-all'?
+A: name: prime-composites-factor-all
+kind: card
+fingerprint: 2a2638c0
+bytes: 1034
+
+### addr:prime-eigenspace [address]
+Q: What is the address record for 'prime-eigenspace'?
+A: name: prime-eigenspace
+kind: card
+fingerprint: 847a7613
+bytes: 1274
+
+### addr:prime-eigenspace-store [address]
+Q: What is the address record for 'prime-eigenspace-store'?
+A: name: prime-eigenspace-store
+kind: card
+fingerprint: 56de7328
+bytes: 1211
+
+### addr:prime-function [address]
+Q: What is the address record for 'prime-function'?
+A: name: prime-function
+kind: card
+fingerprint: d3ed2f1c
+bytes: 1401
+
+### addr:prime-function-expansion [address]
+Q: What is the address record for 'prime-function-expansion'?
+A: name: prime-function-expansion
+kind: card
+fingerprint: d54a3ed6
+bytes: 1862
+
+### addr:prime-function-growth [address]
+Q: What is the address record for 'prime-function-growth'?
+A: name: prime-function-growth
+kind: card
+fingerprint: 39311659
+bytes: 1354
+
+### addr:prime-function-lowrank [address]
+Q: What is the address record for 'prime-function-lowrank'?
+A: name: prime-function-lowrank
+kind: card
+fingerprint: c61aec83
+bytes: 1421
+
+### addr:prime-identity-machine [address]
+Q: What is the address record for 'prime-identity-machine'?
+A: name: prime-identity-machine
+kind: card
+fingerprint: 392e4329
+bytes: 1505
+
+### addr:prime-index-pairs [address]
+Q: What is the address record for 'prime-index-pairs'?
+A: name: prime-index-pairs
+kind: card
+fingerprint: 4ab205de
+bytes: 1408
+
+### addr:prime-load-readout [address]
+Q: What is the address record for 'prime-load-readout'?
+A: name: prime-load-readout
+kind: card
+fingerprint: 317b37ef
+bytes: 1512
+
+### addr:prime-pipeline-driver [address]
+Q: What is the address record for 'prime-pipeline-driver'?
+A: name: prime-pipeline-driver
+kind: card
+fingerprint: 67eb66de
+bytes: 1003
+
+### addr:prime-space [address]
+Q: What is the address record for 'prime-space'?
+A: name: prime-space
+kind: card
+fingerprint: f8562ea9
+bytes: 1547
+
+### addr:prime-staircase [address]
+Q: What is the address record for 'prime-staircase'?
+A: name: prime-staircase
+kind: card
+fingerprint: 3a165770
+bytes: 1744
+
+### addr:prime-three-node-adjoint [address]
+Q: What is the address record for 'prime-three-node-adjoint'?
+A: name: prime-three-node-adjoint
+kind: card
+fingerprint: a9267d9d
+bytes: 1341
+
+### addr:product-gcd-readout [address]
+Q: What is the address record for 'product-gcd-readout'?
+A: name: product-gcd-readout
+kind: card
+fingerprint: 647d1543
+bytes: 1369
+
+### addr:product-input-node [address]
+Q: What is the address record for 'product-input-node'?
+A: name: product-input-node
+kind: card
+fingerprint: f46ae316
+bytes: 1772
+
+### addr:projection-cache [address]
+Q: What is the address record for 'projection-cache'?
+A: name: projection-cache
+kind: card
+fingerprint: 2d098e96
+bytes: 748
+
+### addr:provisional-node-pool [address]
+Q: What is the address record for 'provisional-node-pool'?
+A: name: provisional-node-pool
+kind: card
+fingerprint: 0dd2fa9e
+bytes: 1139
+
+### addr:pua-token-carry [address]
+Q: What is the address record for 'pua-token-carry'?
+A: name: pua-token-carry
+kind: card
+fingerprint: 1b036600
+bytes: 1250
+
+### addr:pubkey-input-node [address]
+Q: What is the address record for 'pubkey-input-node'?
+A: name: pubkey-input-node
+kind: card
+fingerprint: 0bff0478
+bytes: 1069
+
+### addr:pubkey-oracle [address]
+Q: What is the address record for 'pubkey-oracle'?
+A: name: pubkey-oracle
+kind: card
+fingerprint: 24cb8b05
+bytes: 1231
+
+### addr:queue-driver [address]
+Q: What is the address record for 'queue-driver'?
+A: name: queue-driver
+kind: card
+fingerprint: 305972e5
+bytes: 1656
+
+### addr:quicksort-scan [address]
+Q: What is the address record for 'quicksort-scan'?
+A: name: quicksort-scan
+kind: card
+fingerprint: 3904fa44
+bytes: 1175
+
+### addr:qwen-c-census [address]
+Q: What is the address record for 'qwen-c-census'?
+A: name: qwen-c-census
+kind: card
+fingerprint: 469ffda8
+bytes: 1480
+
+### addr:qwen-c-unitary [address]
+Q: What is the address record for 'qwen-c-unitary'?
+A: name: qwen-c-unitary
+kind: card
+fingerprint: 43153534
+bytes: 1336
+
+### addr:qwen-elf-10k [address]
+Q: What is the address record for 'qwen-elf-10k'?
+A: name: qwen-elf-10k
+kind: card
+fingerprint: f106ea7b
+bytes: 2195
+
+### addr:qwen-packed-elf [address]
+Q: What is the address record for 'qwen-packed-elf'?
+A: name: qwen-packed-elf
+kind: card
+fingerprint: 360f5283
+bytes: 1720
+
+### addr:qwen-questions-archive-token [address]
+Q: What is the address record for 'qwen-questions-archive-token'?
+A: name: qwen-questions-archive-token
+kind: card
+fingerprint: 1bd847a9
+bytes: 1237
+
+### addr:qwen-unpack-bench [address]
+Q: What is the address record for 'qwen-unpack-bench'?
+A: name: qwen-unpack-bench
+kind: card
+fingerprint: a061bcf9
+bytes: 1586
+
+### addr:random-partial-update [address]
+Q: What is the address record for 'random-partial-update'?
+A: name: random-partial-update
+kind: card
+fingerprint: 568b9099
+bytes: 1303
+
+### addr:random-search-factor [address]
+Q: What is the address record for 'random-search-factor'?
+A: name: random-search-factor
+kind: card
+fingerprint: 51b7a048
+bytes: 1113
+
+### addr:range-product-descent [address]
+Q: What is the address record for 'range-product-descent'?
+A: name: range-product-descent
+kind: card
+fingerprint: fc24ca31
+bytes: 1132
+
+### addr:lowrank-factor [address]
+Q: What is the address record for 'lowrank-factor'?
+A: name: lowrank-factor
+kind: card
+fingerprint: a6a0061e
+bytes: 1121
+
+### addr:lowrank-implicit-reduction [address]
+Q: What is the address record for 'lowrank-implicit-reduction'?
+A: name: lowrank-implicit-reduction
+kind: card
+fingerprint: 4984310e
+bytes: 1369
+
+### addr:lowrank-incr [address]
+Q: What is the address record for 'lowrank-incr'?
+A: name: lowrank-incr
+kind: card
+fingerprint: 6fce39e1
+bytes: 487
+
+### addr:lowrank-jump-1e100 [address]
+Q: What is the address record for 'lowrank-jump-1e100'?
+A: name: lowrank-jump-1e100
+kind: card
+fingerprint: 1e765c6e
+bytes: 1393
+
+### addr:lowrank-nonexpand [address]
+Q: What is the address record for 'lowrank-nonexpand'?
+A: name: lowrank-nonexpand
+kind: card
+fingerprint: 31ad58da
+bytes: 133
+
+### addr:lowrank-pseudo [address]
+Q: What is the address record for 'lowrank-pseudo'?
+A: name: lowrank-pseudo
+kind: card
+fingerprint: 31ad58da
+bytes: 133
+
+### addr:lowrank-theory [address]
+Q: What is the address record for 'lowrank-theory'?
+A: name: lowrank-theory
+kind: card
+fingerprint: 31ad58da
+bytes: 133
+
+### addr:recursive-prime-function [address]
+Q: What is the address record for 'recursive-prime-function'?
+A: name: recursive-prime-function
+kind: card
+fingerprint: 254c4198
+bytes: 1233
+
+### addr:recursive-prime-function-2 [address]
+Q: What is the address record for 'recursive-prime-function-2'?
+A: name: recursive-prime-function-2
+kind: card
+fingerprint: 40d12122
+bytes: 1570
+
+### addr:residual-carry [address]
+Q: What is the address record for 'residual-carry'?
+A: name: residual-carry
+kind: card
+fingerprint: 316ab1da
+bytes: 857
+
+### addr:residual-log-factor [address]
+Q: What is the address record for 'residual-log-factor'?
+A: name: residual-log-factor
+kind: card
+fingerprint: 2eca7983
+bytes: 1240
+
+### addr:residual-sum [address]
+Q: What is the address record for 'residual-sum'?
+A: name: residual-sum
+kind: card
+fingerprint: 14fe1d66
+bytes: 1158
+
+### addr:room-token-fridge [address]
+Q: What is the address record for 'room-token-fridge'?
+A: name: room-token-fridge
+kind: card
+fingerprint: f16e413d
+bytes: 1124
+
+### addr:room-token-house [address]
+Q: What is the address record for 'room-token-house'?
+A: name: room-token-house
+kind: card
+fingerprint: e02f31cb
+bytes: 1134
+
+### addr:room-token-library [address]
+Q: What is the address record for 'room-token-library'?
+A: name: room-token-library
+kind: card
+fingerprint: 848edb1e
+bytes: 1134
+
+### addr:room-token-play-lab [address]
+Q: What is the address record for 'room-token-play-lab'?
+A: name: room-token-play-lab
+kind: card
+fingerprint: 5ecac719
+bytes: 1140
+
+### addr:room-token-proof-lab [address]
+Q: What is the address record for 'room-token-proof-lab'?
+A: name: room-token-proof-lab
+kind: card
+fingerprint: 13006f1a
+bytes: 1137
+
+### addr:room-token-rouka [address]
+Q: What is the address record for 'room-token-rouka'?
+A: name: room-token-rouka
+kind: card
+fingerprint: 1a9abb95
+bytes: 1131
+
+### addr:room-token-society [address]
+Q: What is the address record for 'room-token-society'?
+A: name: room-token-society
+kind: card
+fingerprint: f21f0586
+bytes: 1143
+
+### addr:rotation-quadrature-filter [address]
+Q: What is the address record for 'rotation-quadrature-filter'?
+A: name: rotation-quadrature-filter
+kind: card
+fingerprint: cdb4a920
+bytes: 1216
+
+### addr:rsa-2024-three-node [address]
+Q: What is the address record for 'rsa-2024-three-node'?
+A: name: rsa-2024-three-node
+kind: card
+fingerprint: c4652bcc
+bytes: 1436
+
+### addr:rsa-adjoint-division [address]
+Q: What is the address record for 'rsa-adjoint-division'?
+A: name: rsa-adjoint-division
+kind: card
+fingerprint: acc24e46
+bytes: 1160
+
+### addr:rsa-carry-orbit [address]
+Q: What is the address record for 'rsa-carry-orbit'?
+A: name: rsa-carry-orbit
+kind: card
+fingerprint: ee3edd68
+bytes: 1242
+
+### addr:rsa-cipher-eigenspace [address]
+Q: What is the address record for 'rsa-cipher-eigenspace'?
+A: name: rsa-cipher-eigenspace
+kind: card
+fingerprint: 1041e3d3
+bytes: 1205
+
+### addr:rsa-eigenspace-from-public [address]
+Q: What is the address record for 'rsa-eigenspace-from-public'?
+A: name: rsa-eigenspace-from-public
+kind: card
+fingerprint: a0222cac
+bytes: 1403
+
+### addr:rsa-input [address]
+Q: What is the address record for 'rsa-input'?
+A: name: rsa-input
+kind: card
+fingerprint: 66e0adfc
+bytes: 1216
+
+### addr:rsa-key-eigenspace [address]
+Q: What is the address record for 'rsa-key-eigenspace'?
+A: name: rsa-key-eigenspace
+kind: card
+fingerprint: 4cf420d5
+bytes: 1065
+
+### addr:rsa-key-operator [address]
+Q: What is the address record for 'rsa-key-operator'?
+A: name: rsa-key-operator
+kind: card
+fingerprint: 13636a5b
+bytes: 1031
+
+### addr:rsa-lazy-key [address]
+Q: What is the address record for 'rsa-lazy-key'?
+A: name: rsa-lazy-key
+kind: card
+fingerprint: fd4a69ce
+bytes: 1211
+
+### addr:rsa-operator-division [address]
+Q: What is the address record for 'rsa-operator-division'?
+A: name: rsa-operator-division
+kind: card
+fingerprint: 70104c78
+bytes: 1195
+
+### addr:rsa-operator-gradient [address]
+Q: What is the address record for 'rsa-operator-gradient'?
+A: name: rsa-operator-gradient
+kind: card
+fingerprint: f8303c67
+bytes: 1323
+
+### addr:rsa-spectrum [address]
+Q: What is the address record for 'rsa-spectrum'?
+A: name: rsa-spectrum
+kind: card
+fingerprint: 41587c9c
+bytes: 1020
+
+### addr:san-node-bundle [address]
+Q: What is the address record for 'san-node-bundle'?
+A: name: san-node-bundle
+kind: card
+fingerprint: 7466f14f
+bytes: 1694
+
+### addr:scale-carry [address]
+Q: What is the address record for 'scale-carry'?
+A: name: scale-carry
+kind: card
+fingerprint: 7304b202
+bytes: 1499
+
+### addr:scope-placement [address]
+Q: What is the address record for 'scope-placement'?
+A: name: scope-placement
+kind: card
+fingerprint: 45c28620
+bytes: 1332
+
+### addr:self-adjoint-inverse-link [address]
+Q: What is the address record for 'self-adjoint-inverse-link'?
+A: name: self-adjoint-inverse-link
+kind: card
+fingerprint: b94d9d40
+bytes: 1100
+
+### addr:self-adjoint-link [address]
+Q: What is the address record for 'self-adjoint-link'?
+A: name: self-adjoint-link
+kind: card
+fingerprint: fed3bc14
+bytes: 1081
+
+### addr:self-gen [address]
+Q: What is the address record for 'self-gen'?
+A: name: self-gen
+kind: card
+fingerprint: 98767c19
+bytes: 1172
+
+### addr:semiprime-adjoint-link [address]
+Q: What is the address record for 'semiprime-adjoint-link'?
+A: name: semiprime-adjoint-link
+kind: card
+fingerprint: 505dd447
+bytes: 1483
+
+### addr:semiprime-dataset-operator-eigen [address]
+Q: What is the address record for 'semiprime-dataset-operator-eigen'?
+A: name: semiprime-dataset-operator-eigen
+kind: card
+fingerprint: dddeae60
+bytes: 1499
+
+### addr:semiprime-factor-algorithm [address]
+Q: What is the address record for 'semiprime-factor-algorithm'?
+A: name: semiprime-factor-algorithm
+kind: card
+fingerprint: 48317010
+bytes: 1506
+
+### addr:semiprime-input-fold [address]
+Q: What is the address record for 'semiprime-input-fold'?
+A: name: semiprime-input-fold
+kind: card
+fingerprint: f2e99f23
+bytes: 1700
+
+### addr:semiprime-link [address]
+Q: What is the address record for 'semiprime-link'?
+A: name: semiprime-link
+kind: card
+fingerprint: abe3a5f3
+bytes: 1177
+
+### addr:semiprime-link-fold [address]
+Q: What is the address record for 'semiprime-link-fold'?
+A: name: semiprime-link-fold
+kind: card
+fingerprint: 03b49377
+bytes: 1779
+
+### addr:sensor-dma [address]
+Q: What is the address record for 'sensor-dma'?
+A: name: sensor-dma
+kind: card
+fingerprint: 2603be3b
+bytes: 1327
+
+### addr:shape-inference [address]
+Q: What is the address record for 'shape-inference'?
+A: name: shape-inference
+kind: card
+fingerprint: 870f51ee
+bytes: 1607
+
+### addr:shape-total [address]
+Q: What is the address record for 'shape-total'?
+A: name: shape-total
+kind: card
+fingerprint: db7bd27d
+bytes: 1160
+
+### addr:shift-operator [address]
+Q: What is the address record for 'shift-operator'?
+A: name: shift-operator
+kind: card
+fingerprint: b37ef1d2
+bytes: 430
+
+### addr:simd-autovec [address]
+Q: What is the address record for 'simd-autovec'?
+A: name: simd-autovec
+kind: card
+fingerprint: 297f5910
+bytes: 271
+
+### addr:simd-pop-llm [address]
+Q: What is the address record for 'simd-pop-llm'?
+A: name: simd-pop-llm
+kind: card
+fingerprint: c13f48d2
+bytes: 308
+
+### addr:slice-discovery [address]
+Q: What is the address record for 'slice-discovery'?
+A: name: slice-discovery
+kind: card
+fingerprint: fe2bf8f3
+bytes: 589
+
+### addr:span-unitary [address]
+Q: What is the address record for 'span-unitary'?
+A: name: span-unitary
+kind: card
+fingerprint: c516d677
+bytes: 1523
+
+### addr:sparse_scalar_compare [address]
+Q: What is the address record for 'sparse_scalar_compare'?
+A: name: sparse_scalar_compare
+kind: card
+fingerprint: f107b326
+bytes: 444
+
+### addr:spec-grep [address]
+Q: What is the address record for 'spec-grep'?
+A: name: spec-grep
+kind: card
+fingerprint: 1c77a5f9
+bytes: 1392
+
+### addr:spec-vpn [address]
+Q: What is the address record for 'spec-vpn'?
+A: name: spec-vpn
+kind: card
+fingerprint: 25d2b7e3
+bytes: 2732
+
+### addr:sqrt-factorization-edge [address]
+Q: What is the address record for 'sqrt-factorization-edge'?
+A: name: sqrt-factorization-edge
+kind: card
+fingerprint: 3ad38a1e
+bytes: 1567
+
+### addr:sqrt-input-node [address]
+Q: What is the address record for 'sqrt-input-node'?
+A: name: sqrt-input-node
+kind: card
+fingerprint: a86075c9
+bytes: 1572
+
+### addr:stdin-dma [address]
+Q: What is the address record for 'stdin-dma'?
+A: name: stdin-dma
+kind: card
+fingerprint: c52c4a3c
+bytes: 1184
+
+### addr:story-structure [address]
+Q: What is the address record for 'story-structure'?
+A: name: story-structure
+kind: card
+fingerprint: 8a81c462
+bytes: 1801
+
+### addr:streaming-ring-dict [address]
+Q: What is the address record for 'streaming-ring-dict'?
+A: name: streaming-ring-dict
+kind: card
+fingerprint: 24841b60
+bytes: 474
+
+### addr:subexp-qs [address]
+Q: What is the address record for 'subexp-qs'?
+A: name: subexp-qs
+kind: card
+fingerprint: f7e76c5f
+bytes: 1268
+
+### addr:summary-carry [address]
+Q: What is the address record for 'summary-carry'?
+A: name: summary-carry
+kind: card
+fingerprint: 61973cc2
+bytes: 2143
+
+### addr:superdiag-poly [address]
+Q: What is the address record for 'superdiag-poly'?
+A: name: superdiag-poly
+kind: card
+fingerprint: 13551c63
+bytes: 451
+
+### addr:vision-vision [address]
+Q: What is the address record for 'vision-vision'?
+A: name: vision-vision
+kind: card
+fingerprint: 725da4e7
+bytes: 897
+
+### addr:ten-million-digit-prime [address]
+Q: What is the address record for 'ten-million-digit-prime'?
+A: name: ten-million-digit-prime
+kind: card
+fingerprint: 24643392
+bytes: 2124
+
+### addr:text-vs-image-stream [address]
+Q: What is the address record for 'text-vs-image-stream'?
+A: name: text-vs-image-stream
+kind: card
+fingerprint: 1494df5b
+bytes: 1507
+
+### addr:theorem-check-2026-10-30 [address]
+Q: What is the address record for 'theorem-check-2026-10-30'?
+A: name: theorem-check-2026-10-30
+kind: card
+fingerprint: 13d6436a
+bytes: 377
+
+### addr:three-pair-crosstalk-geometric [address]
+Q: What is the address record for 'three-pair-crosstalk-geometric'?
+A: name: three-pair-crosstalk-geometric
+kind: card
+fingerprint: bebc453f
+bytes: 1078
+
+### addr:three-node-2p [address]
+Q: What is the address record for 'three-node-2p'?
+A: name: three-node-2p
+kind: card
+fingerprint: 069f02ef
+bytes: 1884
+
+### addr:three-node-2p-500 [address]
+Q: What is the address record for 'three-node-2p-500'?
+A: name: three-node-2p-500
+kind: card
+fingerprint: c21877df
+bytes: 1633
+
+### addr:three-node-adjoint [address]
+Q: What is the address record for 'three-node-adjoint'?
+A: name: three-node-adjoint
+kind: card
+fingerprint: e831b405
+bytes: 1222
+
+### addr:three-node-base-representation [address]
+Q: What is the address record for 'three-node-base-representation'?
+A: name: three-node-base-representation
+kind: card
+fingerprint: 0c8c7c52
+bytes: 1706
+
+### addr:three-node-circuit [address]
+Q: What is the address record for 'three-node-circuit'?
+A: name: three-node-circuit
+kind: card
+fingerprint: bc77f042
+bytes: 1899
+
+### addr:three-node-continuations [address]
+Q: What is the address record for 'three-node-continuations'?
+A: name: three-node-continuations
+kind: card
+fingerprint: 44591210
+bytes: 1916
+
+### addr:three-node-crosstalk-tower [address]
+Q: What is the address record for 'three-node-crosstalk-tower'?
+A: name: three-node-crosstalk-tower
+kind: card
+fingerprint: bc66ed00
+bytes: 1232
+
+### addr:three-node-cube-from-nodes [address]
+Q: What is the address record for 'three-node-cube-from-nodes'?
+A: name: three-node-cube-from-nodes
+kind: card
+fingerprint: d7c4e488
+bytes: 1415
+
+### addr:three-node-cubic-crosstalk [address]
+Q: What is the address record for 'three-node-cubic-crosstalk'?
+A: name: three-node-cubic-crosstalk
+kind: card
+fingerprint: c42c1ea8
+bytes: 1356
+
+### addr:three-node-d-input [address]
+Q: What is the address record for 'three-node-d-input'?
+A: name: three-node-d-input
+kind: card
+fingerprint: fd96dc9d
+bytes: 2158
+
+### addr:three-node-dagger [address]
+Q: What is the address record for 'three-node-dagger'?
+A: name: three-node-dagger
+kind: card
+fingerprint: 012f776b
+bytes: 1244
+
+### addr:three-node-dagger-nodes [address]
+Q: What is the address record for 'three-node-dagger-nodes'?
+A: name: three-node-dagger-nodes
+kind: card
+fingerprint: 4d59834b
+bytes: 1569
+
+### addr:three-node-dagger-read [address]
+Q: What is the address record for 'three-node-dagger-read'?
+A: name: three-node-dagger-read
+kind: card
+fingerprint: ab6c48f4
+bytes: 1605
+
+### addr:three-node-definition [address]
+Q: What is the address record for 'three-node-definition'?
+A: name: three-node-definition
+kind: card
+fingerprint: c6c19cee
+bytes: 2337
+
+### addr:three-node-e-crosstalk [address]
+Q: What is the address record for 'three-node-e-crosstalk'?
+A: name: three-node-e-crosstalk
+kind: card
+fingerprint: 2b453ec2
+bytes: 1189
+
+### addr:three-node-e-trial [address]
+Q: What is the address record for 'three-node-e-trial'?
+A: name: three-node-e-trial
+kind: card
+fingerprint: 56ea3569
+bytes: 1664
+
+### addr:three-node-euler-document [address]
+Q: What is the address record for 'three-node-euler-document'?
+A: name: three-node-euler-document
+kind: card
+fingerprint: 2b1d7a7b
+bytes: 2473
+
+### addr:three-node-event-route [address]
+Q: What is the address record for 'three-node-event-route'?
+A: name: three-node-event-route
+kind: card
+fingerprint: 6d3c1c6d
+bytes: 2130
+
+### addr:three-node-factorization [address]
+Q: What is the address record for 'three-node-factorization'?
+A: name: three-node-factorization
+kind: card
+fingerprint: 1a336693
+bytes: 1238
+
+### addr:three-node-implicit-ledger [address]
+Q: What is the address record for 'three-node-implicit-ledger'?
+A: name: three-node-implicit-ledger
+kind: card
+fingerprint: f323ca8c
+bytes: 1928
+
+### addr:three-node-linear-expansion [address]
+Q: What is the address record for 'three-node-linear-expansion'?
+A: name: three-node-linear-expansion
+kind: card
+fingerprint: 7db3a99c
+bytes: 1629
+
+### addr:three-node-machine-rebuilt [address]
+Q: What is the address record for 'three-node-machine-rebuilt'?
+A: name: three-node-machine-rebuilt
+kind: card
+fingerprint: 9ecffec1
+bytes: 2414
+
+### addr:three-node-multop-eig [address]
+Q: What is the address record for 'three-node-multop-eig'?
+A: name: three-node-multop-eig
+kind: card
+fingerprint: 22ce9bd4
+bytes: 1191
+
+### addr:three-node-oneshot-residual [address]
+Q: What is the address record for 'three-node-oneshot-residual'?
+A: name: three-node-oneshot-residual
+kind: card
+fingerprint: 04fab764
+bytes: 1713
+
+### addr:three-node-orthogonal-c [address]
+Q: What is the address record for 'three-node-orthogonal-c'?
+A: name: three-node-orthogonal-c
+kind: card
+fingerprint: 8a2ba619
+bytes: 1321
+
+### addr:three-node-orthogonal-planes [address]
+Q: What is the address record for 'three-node-orthogonal-planes'?
+A: name: three-node-orthogonal-planes
+kind: card
+fingerprint: 7ff36cc7
+bytes: 1529
+
+### addr:three-node-pair-adjoint [address]
+Q: What is the address record for 'three-node-pair-adjoint'?
+A: name: three-node-pair-adjoint
+kind: card
+fingerprint: 06042b77
+bytes: 1268
+
+### addr:three-node-pairs [address]
+Q: What is the address record for 'three-node-pairs'?
+A: name: three-node-pairs
+kind: card
+fingerprint: cbd8e101
+bytes: 1379
+
+### addr:three-node-range-cubed [address]
+Q: What is the address record for 'three-node-range-cubed'?
+A: name: three-node-range-cubed
+kind: card
+fingerprint: b09aa522
+bytes: 2145
+
+### addr:three-node-read-pass [address]
+Q: What is the address record for 'three-node-read-pass'?
+A: name: three-node-read-pass
+kind: card
+fingerprint: 68d61126
+bytes: 1893
+
+### addr:three-node-roles [address]
+Q: What is the address record for 'three-node-roles'?
+A: name: three-node-roles
+kind: card
+fingerprint: 2c4e5da1
+bytes: 1849
+
+### addr:three-node-scalar-nodes [address]
+Q: What is the address record for 'three-node-scalar-nodes'?
+A: name: three-node-scalar-nodes
+kind: card
+fingerprint: d9314eb2
+bytes: 1808
+
+### addr:three-node-scaled-controls [address]
+Q: What is the address record for 'three-node-scaled-controls'?
+A: name: three-node-scaled-controls
+kind: card
+fingerprint: bcc240f7
+bytes: 1378
+
+### addr:three-node-self-dual-a [address]
+Q: What is the address record for 'three-node-self-dual-a'?
+A: name: three-node-self-dual-a
+kind: card
+fingerprint: ec149fb9
+bytes: 1628
+
+### addr:three-node-separation-seats [address]
+Q: What is the address record for 'three-node-separation-seats'?
+A: name: three-node-separation-seats
+kind: card
+fingerprint: 5b3f3fd4
+bytes: 1920
+
+### addr:three-node-term-removal-audit [address]
+Q: What is the address record for 'three-node-term-removal-audit'?
+A: name: three-node-term-removal-audit
+kind: card
+fingerprint: 4136600e
+bytes: 1860
+
+### addr:tis-multi-env [address]
+Q: What is the address record for 'tis-multi-env'?
+A: name: tis-multi-env
+kind: card
+fingerprint: 44883469
+bytes: 2427
+
+### addr:token-dict-space-carry [address]
+Q: What is the address record for 'token-dict-space-carry'?
+A: name: token-dict-space-carry
+kind: card
+fingerprint: d649078d
+bytes: 1653
+
+### addr:token-fallback-generation-lowrank [address]
+Q: What is the address record for 'token-fallback-generation-lowrank'?
+A: name: token-fallback-generation-lowrank
+kind: card
+fingerprint: bf0e2659
+bytes: 1758
+
+### addr:tokenizer-dict-carry [address]
+Q: What is the address record for 'tokenizer-dict-carry'?
+A: name: tokenizer-dict-carry
+kind: card
+fingerprint: 9129cc97
+bytes: 1629
+
+### addr:transformer-link [address]
+Q: What is the address record for 'transformer-link'?
+A: name: transformer-link
+kind: card
+fingerprint: 7a8ef45b
+bytes: 558
+
+### addr:transition-link-compose [address]
+Q: What is the address record for 'transition-link-compose'?
+A: name: transition-link-compose
+kind: card
+fingerprint: fd173944
+bytes: 1754
+
+### addr:transition-lowrank [address]
+Q: What is the address record for 'transition-lowrank'?
+A: name: transition-lowrank
+kind: card
+fingerprint: b68a7976
+bytes: 1658
+
+### addr:tree-path-superpose [address]
+Q: What is the address record for 'tree-path-superpose'?
+A: name: tree-path-superpose
+kind: card
+fingerprint: 678f2f9a
+bytes: 1733
+
+### addr:twin-primes [address]
+Q: What is the address record for 'twin-primes'?
+A: name: twin-primes
+kind: card
+fingerprint: acbcea9f
+bytes: 1644
+
+### addr:ultra-compressed-link [address]
+Q: What is the address record for 'ultra-compressed-link'?
+A: name: ultra-compressed-link
+kind: card
+fingerprint: a35ce1a5
+bytes: 424
+
+### addr:ultra-decoder [address]
+Q: What is the address record for 'ultra-decoder'?
+A: name: ultra-decoder
+kind: card
+fingerprint: eaa1e9a9
+bytes: 223
+
+### addr:ultraman [address]
+Q: What is the address record for 'ultraman'?
+A: name: ultraman
+kind: card
+fingerprint: afa16f20
+bytes: 1411
+
+### addr:unified-boundary [address]
+Q: What is the address record for 'unified-boundary'?
+A: name: unified-boundary
+kind: card
+fingerprint: 9fedb1ae
+bytes: 457
+
+### addr:unitary-hermitian-output [address]
+Q: What is the address record for 'unitary-hermitian-output'?
+A: name: unitary-hermitian-output
+kind: card
+fingerprint: e5f4bb25
+bytes: 1185
+
+### addr:unitary-invariant [address]
+Q: What is the address record for 'unitary-invariant'?
+A: name: unitary-invariant
+kind: card
+fingerprint: 230dfba4
+bytes: 1348
+
+### addr:unknown-huge-prime [address]
+Q: What is the address record for 'unknown-huge-prime'?
+A: name: unknown-huge-prime
+kind: card
+fingerprint: 6532d700
+bytes: 2086
+
+### addr:utf8-token-coords [address]
+Q: What is the address record for 'utf8-token-coords'?
+A: name: utf8-token-coords
+kind: card
+fingerprint: 3206d805
+bytes: 521
+
+### addr:variable-log-120 [address]
+Q: What is the address record for 'variable-log-120'?
+A: name: variable-log-120
+kind: card
+fingerprint: b93ce47a
+bytes: 1081
+
+### addr:variable-node-120 [address]
+Q: What is the address record for 'variable-node-120'?
+A: name: variable-node-120
+kind: card
+fingerprint: 4b4c35a0
+bytes: 1348
+
+### addr:variable-node-20100 [address]
+Q: What is the address record for 'variable-node-20100'?
+A: name: variable-node-20100
+kind: card
+fingerprint: e9dd786e
+bytes: 1825
+
+### addr:variable-node-eigenspace [address]
+Q: What is the address record for 'variable-node-eigenspace'?
+A: name: variable-node-eigenspace
+kind: card
+fingerprint: 8d01c71a
+bytes: 1312
+
+### addr:variable-node-link [address]
+Q: What is the address record for 'variable-node-link'?
+A: name: variable-node-link
+kind: card
+fingerprint: b27da329
+bytes: 1270
+
+### addr:variable-node-three [address]
+Q: What is the address record for 'variable-node-three'?
+A: name: variable-node-three
+kind: card
+fingerprint: 46131753
+bytes: 1340
+
+### addr:variable-node-three-pairs [address]
+Q: What is the address record for 'variable-node-three-pairs'?
+A: name: variable-node-three-pairs
+kind: card
+fingerprint: 85ad1fa3
+bytes: 1203
+
+### addr:variable-node-three-pairs-1000 [address]
+Q: What is the address record for 'variable-node-three-pairs-1000'?
+A: name: variable-node-three-pairs-1000
+kind: card
+fingerprint: c30a01ea
+bytes: 1313
+
+### addr:variable-node-three-pairs-120 [address]
+Q: What is the address record for 'variable-node-three-pairs-120'?
+A: name: variable-node-three-pairs-120
+kind: card
+fingerprint: f795e001
+bytes: 1339
+
+### addr:version-forge [address]
+Q: What is the address record for 'version-forge'?
+A: name: version-forge
+kind: card
+fingerprint: 3b2283e9
+bytes: 290
+
+### addr:vm-driver [address]
+Q: What is the address record for 'vm-driver'?
+A: name: vm-driver
+kind: card
+fingerprint: b8639da2
+bytes: 1376
+
+### addr:vm-traffic-observe [address]
+Q: What is the address record for 'vm-traffic-observe'?
+A: name: vm-traffic-observe
+kind: card
+fingerprint: 690639d6
+bytes: 1832
+
+### addr:vmbox-driver [address]
+Q: What is the address record for 'vmbox-driver'?
+A: name: vmbox-driver
+kind: card
+fingerprint: 4266e75c
+bytes: 1986
+
+### addr:x11-driver [address]
+Q: What is the address record for 'x11-driver'?
+A: name: x11-driver
+kind: card
+fingerprint: d19199d0
+bytes: 373
+
+### addr:all-files-token-work [address]
+Q: What is the address record for 'all-files-token-work'?
+A: name: all-files-token-work
+kind: provisional
+fingerprint: 88829279
+bytes: 744
+
+### addr:arrival-w-ledger [address]
+Q: What is the address record for 'arrival-w-ledger'?
+A: name: arrival-w-ledger
+kind: provisional
+fingerprint: 9988ca54
+bytes: 250
+
+### addr:assert-bitflag [address]
+Q: What is the address record for 'assert-bitflag'?
+A: name: assert-bitflag
+kind: provisional
+fingerprint: 051eef69
+bytes: 259
+
+### addr:both-zero-df1-w [address]
+Q: What is the address record for 'both-zero-df1-w'?
+A: name: both-zero-df1-w
+kind: provisional
+fingerprint: 604f456e
+bytes: 264
+
+### addr:bulk-agent [address]
+Q: What is the address record for 'bulk-agent'?
+A: name: bulk-agent
+kind: provisional
+fingerprint: 9469d97c
+bytes: 1943
+
+### addr:bulk-binary [address]
+Q: What is the address record for 'bulk-binary'?
+A: name: bulk-binary
+kind: provisional
+fingerprint: 44c9fb47
+bytes: 1840
+
+### addr:bulk-carry [address]
+Q: What is the address record for 'bulk-carry'?
+A: name: bulk-carry
+kind: provisional
+fingerprint: 046e78d9
+bytes: 1268
+
+### addr:bulk-compiler [address]
+Q: What is the address record for 'bulk-compiler'?
+A: name: bulk-compiler
+kind: provisional
+fingerprint: 784f9d06
+bytes: 1620
+
+### addr:bulk-context [address]
+Q: What is the address record for 'bulk-context'?
+A: name: bulk-context
+kind: provisional
+fingerprint: 70318e37
+bytes: 1283
+
+### addr:bulk-general-purpose [address]
+Q: What is the address record for 'bulk-general-purpose'?
+A: name: bulk-general-purpose
+kind: provisional
+fingerprint: 539e686e
+bytes: 1594
+
+### addr:bulk-gradient [address]
+Q: What is the address record for 'bulk-gradient'?
+A: name: bulk-gradient
+kind: provisional
+fingerprint: 18ef90ab
+bytes: 1233
+
+### addr:bulk-implicitization [address]
+Q: What is the address record for 'bulk-implicitization'?
+A: name: bulk-implicitization
+kind: provisional
+fingerprint: f96111cf
+bytes: 1480
+
+### addr:bulk-kaggle [address]
+Q: What is the address record for 'bulk-kaggle'?
+A: name: bulk-kaggle
+kind: provisional
+fingerprint: f03b01e3
+bytes: 1305
+
+### addr:bulk-llama [address]
+Q: What is the address record for 'bulk-llama'?
+A: name: bulk-llama
+kind: provisional
+fingerprint: ae31c8bb
+bytes: 1245
+
+### addr:bulk-meta [address]
+Q: What is the address record for 'bulk-meta'?
+A: name: bulk-meta
+kind: provisional
+fingerprint: 23f5d081
+bytes: 1290
+
+### addr:bulk-model [address]
+Q: What is the address record for 'bulk-model'?
+A: name: bulk-model
+kind: provisional
+fingerprint: 37345072
+bytes: 1244
+
+### addr:bulk-muse [address]
+Q: What is the address record for 'bulk-muse'?
+A: name: bulk-muse
+kind: provisional
+fingerprint: d300f003
+bytes: 1830
+
+### addr:bulk-process [address]
+Q: What is the address record for 'bulk-process'?
+A: name: bulk-process
+kind: provisional
+fingerprint: 69c97c1c
+bytes: 1247
+
+### addr:bulk-public-key [address]
+Q: What is the address record for 'bulk-public-key'?
+A: name: bulk-public-key
+kind: provisional
+fingerprint: 3eeac8e1
+bytes: 1390
+
+### addr:bulk-python [address]
+Q: What is the address record for 'bulk-python'?
+A: name: bulk-python
+kind: provisional
+fingerprint: 3b2e03df
+bytes: 1275
+
+### addr:bulk-soul [address]
+Q: What is the address record for 'bulk-soul'?
+A: name: bulk-soul
+kind: provisional
+fingerprint: e90658c7
+bytes: 1598
+
+### addr:bulk-space [address]
+Q: What is the address record for 'bulk-space'?
+A: name: bulk-space
+kind: provisional
+fingerprint: 830d2658
+bytes: 1589
+
+### addr:bulk-token [address]
+Q: What is the address record for 'bulk-token'?
+A: name: bulk-token
+kind: provisional
+fingerprint: d31545fd
+bytes: 1325
+
+### addr:bulk-hypothesis-device [address]
+Q: What is the address record for 'bulk-hypothesis-device'?
+A: name: bulk-hypothesis-device
+kind: provisional
+fingerprint: c013d8a7
+bytes: 1373
+
+### addr:cayley-hamilton-hook [address]
+Q: What is the address record for 'cayley-hamilton-hook'?
+A: name: cayley-hamilton-hook
+kind: provisional
+fingerprint: 1c0f3b5f
+bytes: 373
+
+### addr:chat-history-line-tokens [address]
+Q: What is the address record for 'chat-history-line-tokens'?
+A: name: chat-history-line-tokens
+kind: provisional
+fingerprint: f9646135
+bytes: 961
+
+### addr:chatgpt-share-extraction [address]
+Q: What is the address record for 'chatgpt-share-extraction'?
+A: name: chatgpt-share-extraction
+kind: provisional
+fingerprint: 3212e0c3
+bytes: 286
+
+### addr:column-weight-sweep [address]
+Q: What is the address record for 'column-weight-sweep'?
+A: name: column-weight-sweep
+kind: provisional
+fingerprint: 730be849
+bytes: 248
+
+### addr:df2-address-w-identity [address]
+Q: What is the address record for 'df2-address-w-identity'?
+A: name: df2-address-w-identity
+kind: provisional
+fingerprint: 0c4746d8
+bytes: 255
+
+### addr:dict-ledger-chain [address]
+Q: What is the address record for 'dict-ledger-chain'?
+A: name: dict-ledger-chain
+kind: provisional
+fingerprint: abc9b6cc
+bytes: 277
+
+### addr:dom-shared-factor [address]
+Q: What is the address record for 'dom-shared-factor'?
+A: name: dom-shared-factor
+kind: provisional
+fingerprint: 9da494e8
+bytes: 279
+
+### addr:column-carry-multichannel [address]
+Q: What is the address record for 'column-carry-multichannel'?
+A: name: column-carry-multichannel
+kind: provisional
+fingerprint: 79eff845
+bytes: 249
+
+### addr:era-concept-lowrank-tensor [address]
+Q: What is the address record for 'era-concept-lowrank-tensor'?
+A: name: era-concept-lowrank-tensor
+kind: provisional
+fingerprint: ebbef995
+bytes: 791
+
+### addr:factor-sign-ternary [address]
+Q: What is the address record for 'factor-sign-ternary'?
+A: name: factor-sign-ternary
+kind: provisional
+fingerprint: 14c45188
+bytes: 2150
+
+### addr:five-year-dormancy [address]
+Q: What is the address record for 'five-year-dormancy'?
+A: name: five-year-dormancy
+kind: provisional
+fingerprint: 6d88f730
+bytes: 1739
+
+### addr:fuzzy-meta-search [address]
+Q: What is the address record for 'fuzzy-meta-search'?
+A: name: fuzzy-meta-search
+kind: provisional
+fingerprint: d5996d3e
+bytes: 1131
+
+### addr:general-port-corelib [address]
+Q: What is the address record for 'general-port-corelib'?
+A: name: general-port-corelib
+kind: provisional
+fingerprint: 7cbc9398
+bytes: 267
+
+### addr:generation-w-reuse [address]
+Q: What is the address record for 'generation-w-reuse'?
+A: name: generation-w-reuse
+kind: provisional
+fingerprint: 9ef68c55
+bytes: 247
+
+### addr:intent-distribution-summary [address]
+Q: What is the address record for 'intent-distribution-summary'?
+A: name: intent-distribution-summary
+kind: provisional
+fingerprint: b3789c4a
+bytes: 283
+
+### addr:intent-onehot-cost [address]
+Q: What is the address record for 'intent-onehot-cost'?
+A: name: intent-onehot-cost
+kind: provisional
+fingerprint: af99929c
+bytes: 266
+
+### addr:intent-representative-carry [address]
+Q: What is the address record for 'intent-representative-carry'?
+A: name: intent-representative-carry
+kind: provisional
+fingerprint: 8ea07854
+bytes: 289
+
+### addr:provisional-entry-work [address]
+Q: What is the address record for 'provisional-entry-work'?
+A: name: provisional-entry-work
+kind: provisional
+fingerprint: f314a17a
+bytes: 632
+
+### addr:corelib-node [address]
+Q: What is the address record for 'corelib-node'?
+A: name: corelib-node
+kind: provisional
+fingerprint: 5af08bf1
+bytes: 280
+
+### addr:leaf-self-adjoint [address]
+Q: What is the address record for 'leaf-self-adjoint'?
+A: name: leaf-self-adjoint
+kind: provisional
+fingerprint: 3ee7da61
+bytes: 282
+
+### addr:linkbin-mode-axis-ledger [address]
+Q: What is the address record for 'linkbin-mode-axis-ledger'?
+A: name: linkbin-mode-axis-ledger
+kind: provisional
+fingerprint: 1847fb60
+bytes: 6982
+
+### addr:nl-meta-search-room [address]
+Q: What is the address record for 'nl-meta-search-room'?
+A: name: nl-meta-search-room
+kind: provisional
+fingerprint: 2a5fc4e2
+bytes: 609
+
+### addr:numeric-experiment-default [address]
+Q: What is the address record for 'numeric-experiment-default'?
+A: name: numeric-experiment-default
+kind: provisional
+fingerprint: 2d94942f
+bytes: 224
+
+### addr:orthogonal-convolution [address]
+Q: What is the address record for 'orthogonal-convolution'?
+A: name: orthogonal-convolution
+kind: provisional
+fingerprint: 80ae131a
+bytes: 892
+
+### addr:permutation-ledger [address]
+Q: What is the address record for 'permutation-ledger'?
+A: name: permutation-ledger
+kind: provisional
+fingerprint: 6b0c5b53
+bytes: 534
+
+### addr:model-pilot [address]
+Q: What is the address record for 'model-pilot'?
+A: name: model-pilot
+kind: provisional
+fingerprint: 12f0a0c2
+bytes: 506
+
+### addr:node-remove-insert [address]
+Q: What is the address record for 'node-remove-insert'?
+A: name: node-remove-insert
+kind: provisional
+fingerprint: c4e5b77c
+bytes: 1636
+
+### addr:node-todo-ledger [address]
+Q: What is the address record for 'node-todo-ledger'?
+A: name: node-todo-ledger
+kind: provisional
+fingerprint: 6aadf46d
+bytes: 253
+
+### addr:provisional-immediate-register [address]
+Q: What is the address record for 'provisional-immediate-register'?
+A: name: provisional-immediate-register
+kind: provisional
+fingerprint: 4b7fc288
+bytes: 919
+
+### addr:quadrant-overwrite [address]
+Q: What is the address record for 'quadrant-overwrite'?
+A: name: quadrant-overwrite
+kind: provisional
+fingerprint: 80941726
+bytes: 265
+
+### addr:query-dictionary-carry [address]
+Q: What is the address record for 'query-dictionary-carry'?
+A: name: query-dictionary-carry
+kind: provisional
+fingerprint: a6943b16
+bytes: 256
+
+### addr:lowrank-chain-2026-12-21 [address]
+Q: What is the address record for 'lowrank-chain-2026-12-21'?
+A: name: lowrank-chain-2026-12-21
+kind: provisional
+fingerprint: 9bbdcc68
+bytes: 245
+
+### addr:lowrank-column-separated-address [address]
+Q: What is the address record for 'lowrank-column-separated-address'?
+A: name: lowrank-column-separated-address
+kind: provisional
+fingerprint: a388a464
+bytes: 285
+
+### addr:lowrank-compression-empty [address]
+Q: What is the address record for 'lowrank-compression-empty'?
+A: name: lowrank-compression-empty
+kind: provisional
+fingerprint: dee61997
+bytes: 295
+
+### addr:lowrank-compression-ledger [address]
+Q: What is the address record for 'lowrank-compression-ledger'?
+A: name: lowrank-compression-ledger
+kind: provisional
+fingerprint: 0ea3013b
+bytes: 282
+
+### addr:lowrank-compression-meta-index [address]
+Q: What is the address record for 'lowrank-compression-meta-index'?
+A: name: lowrank-compression-meta-index
+kind: provisional
+fingerprint: f951ad5b
+bytes: 293
+
+### addr:lowrank-meta-no-template [address]
+Q: What is the address record for 'lowrank-meta-no-template'?
+A: name: lowrank-meta-no-template
+kind: provisional
+fingerprint: 742408f2
+bytes: 276
+
+### addr:lowrank-name-slug [address]
+Q: What is the address record for 'lowrank-name-slug'?
+A: name: lowrank-name-slug
+kind: provisional
+fingerprint: e7d018df
+bytes: 241
+
+### addr:rollback-operator-eigenspace [address]
+Q: What is the address record for 'rollback-operator-eigenspace'?
+A: name: rollback-operator-eigenspace
+kind: provisional
+fingerprint: 29e93daa
+bytes: 289
+
+### addr:san-node-bundle [address]
+Q: What is the address record for 'san-node-bundle'?
+A: name: san-node-bundle
+kind: provisional
+fingerprint: c61f462e
+bytes: 2162
+
+### addr:tall-screenshot-autoheight [address]
+Q: What is the address record for 'tall-screenshot-autoheight'?
+A: name: tall-screenshot-autoheight
+kind: provisional
+fingerprint: 4b25adfa
+bytes: 249
+
+### addr:two-stage-name-residual [address]
+Q: What is the address record for 'two-stage-name-residual'?
+A: name: two-stage-name-residual
+kind: provisional
+fingerprint: 672ced6b
+bytes: 254
+
+### addr:two-stage-natural-query [address]
+Q: What is the address record for 'two-stage-natural-query'?
+A: name: two-stage-natural-query
+kind: provisional
+fingerprint: 61f74db9
+bytes: 269
+
+### addr:webkit-visibility [address]
+Q: What is the address record for 'webkit-visibility'?
+A: name: webkit-visibility
+kind: provisional
+fingerprint: d2ea5b4e
+bytes: 269
