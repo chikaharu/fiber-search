@@ -36,6 +36,16 @@ okurigana 0.667 -> 1.000, plural 0.250 -> 1.000, typo 0.125 ->
 1.000; wall about 87 ms/query (x1.70). Cost is paid only by the
 layer that opens.
 
+A later measurement (89 concepts x 8 languages = 712 queries) found
+Japanese the weakest language (top-1 0.528): kanji compounds were
+buried under partial-match ties at the same score, pushed out of
+the top 10 by tie-breaking. Two fixes, measured before wiring:
+storing the Japanese dictionary field 1-char space-separated
+(matching on the space-stripped form), and giving exact dictionary
+matches a score bonus over partial hits (offline ja top-1
+0.670 -> 0.714, zh 0.802 -> 0.956). Coverage being closed (no empty
+cells) and reachability are different things.
+
 ## Multilingual dictionary
 
 94 concepts x 8 languages (ja/en/zh/ko/es/fr/de/ru), no empty cells,
